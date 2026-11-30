@@ -139,8 +139,11 @@ def parse_official_photo(html):
 
 
 def parse_hochi(html):
+    bodies = html.split('<li class="article-list__item">')[1:]
+    if not bodies:
+        raise ValueError(f"no articles in {len(html)} chars: {html[:200]!r}")
     items = []
-    for body in html.split('<li class="article-list__item">')[1:]:
+    for body in bodies:
         title = text_of(re.search(r'article-list__title">(.*?)</h3>', body, re.S).group(1))
         if not KOFU.search(title):
             continue
@@ -313,8 +316,8 @@ def collect(now, fetch=fetch, sleep=time.sleep, since=None):
             print(f"skip {label}: {e!r}", file=sys.stderr)
             return default
 
-    def listing(url, parser):
-        html = fetch(url)
+    def listing(url, parser, encoding="utf-8"):
+        html = fetch(url, encoding)
         items = parser(html)
         if not items:
             raise ValueError(f"no items in {len(html)} chars: {html[:200]!r}")
@@ -355,21 +358,21 @@ def collect(now, fetch=fetch, sleep=time.sleep, since=None):
         except Exception as e:
             print(f"no photo for {r['title'][:20]}: {e!r}"[:200], file=sys.stderr)
 
-    def club():
-        return {**parse_schedule(fetch(SCHEDULE_URL), now), "players": parse_players(fetch(PLAYERS_URL))}
+    def schedule():
+        html = fetch(SCHEDULE_URL)
+        got = parse_schedule(html, now)
+        if not got["league"]:
+            raise ValueError(f"no standings in {len(html)} chars: {html[:200]!r}")
+        return got
 
-    club = attempt("Jリーグ公式", club, {"record": None, "rank": None, "league": None, "next": None, "players": []})
+    club = attempt("Jリーグ公式", schedule, {"record": None, "rank": None, "league": None, "next": None})
+    club["players"] = attempt("Jリーグ公式の選手一覧", lambda: listing(PLAYERS_URL, parse_players), [])
 
     def five_ch():
         keys = parse_subject(fetch(SUBJECT_URL, "cp932"))
-
-        def thread(key):
-            html = fetch(THREAD_URL.format(key), "cp932")
-            posts = parse_5ch(html, key)
-            if not posts:
-                raise ValueError(f"no posts in {len(html)} chars: {html[:200]!r}")
-            return posts
-
+        if not all(keys.values()):
+            raise ValueError(f"thread missing in subject.txt: {keys}")
+        thread = lambda key: listing(THREAD_URL.format(key), lambda html: parse_5ch(html, key), "cp932")
         keywords = ["甲府", "ヴァンフォーレ", *club["players"]]
         return {
             "kofu5ch": [p for key in keys["kofu5ch"] for p in thread(key)],
@@ -385,6 +388,8 @@ def collect(now, fetch=fetch, sleep=time.sleep, since=None):
             if not fresh or any(p["published"] < board_cutoff for p in found):
                 break
             sleep(1)
+        if not posts:
+            raise ValueError("no posts in the first page")
         return list(posts.values())
 
     boards = attempt("5ch", five_ch, {"kofu5ch": [], "ra": []})
