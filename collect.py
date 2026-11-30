@@ -222,9 +222,9 @@ def parse_subject(txt):
 
 def parse_5ch(html, key):
     pattern = (
-        r'<div id="(\d+)"[^>]*class="clear post">.*?<span class="date">'
-        r"(\d+)/(\d+)/(\d+)\(.\) (\d+):(\d+):(\d+)[^<]*</span>.*?"
-        r'<div class="post-content">(.*?)</div></div>'
+        r'<div id="(\d+)"[^>]*class="clear post"[^>]*>.*?<time class="date"[^>]*>'
+        r"(\d+)/(\d+)/(\d+)\(.\) (\d+):(\d+):(\d+)[^<]*</time>.*?"
+        r'<div class="post-content"[^>]*>(.*?)</div></div>'
     )
     posts = []
     for no, y, mo, d, h, mi, s, body in re.findall(pattern, html, re.S):
