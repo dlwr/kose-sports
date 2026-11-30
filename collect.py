@@ -388,6 +388,8 @@ def collect(now, fetch=fetch, sleep=time.sleep, since=None):
             if not fresh or any(p["published"] < board_cutoff for p in found):
                 break
             sleep(1)
+        else:
+            failures.append("超掲示板の古い投稿")
         if not posts:
             raise ValueError("no posts in the first page")
         return list(posts.values())
