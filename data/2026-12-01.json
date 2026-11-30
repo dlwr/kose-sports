@@ -1,0 +1,344 @@
+{
+ "date": "2026-12-01",
+ "collected_at": "2026-12-01T06:01:06.442881+09:00",
+ "club": {
+  "record": "3勝3分14敗",
+  "rank": 20,
+  "league": "明治安田Ｊ２リーグ",
+  "next": {
+   "date": "2026-12-05",
+   "round": "第21節",
+   "time": "14:00",
+   "opponent": "サガン鳥栖",
+   "home": true,
+   "venue": "ＪＩＴ　リサイクルインク　スタジアム"
+  }
+ },
+ "digest": {
+  "closed": false,
+  "links_only": false,
+  "top": {
+   "headline": "3得点の収穫、5失点の代償",
+   "body": "ブログ「甲府を考える｜試合とデータ」は、29日の新潟戦（3-5）を、内田一夫監督就任2試合目の一戦として振り返り、「攻撃的になることと、無防備になることは違う」と論じている。\n筆者は、守備を優先してシュート3本に終わった前節の湘南戦から中3日で、首位を相手に今季最多の3得点を奪ったことを「確かな事実」と位置づけ、攻撃面の変化は前向きに捉えたいとしている。一方で、後半だけで5失点して6連敗となった結果を踏まえ、攻撃力が改善したと評価してよいのかと問いかけている。\nそのうえで、5失点は攻撃的になったことの代償だったのかを併せて考えるとし、不運にも感じられる失点があったことにも触れながら、3得点の「再現性」に目を向けている。\n甲府は3勝3分14敗の20位で最下位。次は5日14時から、第21節のホーム鳥栖戦に臨む。",
+   "links": [
+    {
+     "title": "【甲府考察】3得点の収穫と5失点の代償。攻撃的になることと、無防備になることは違う。",
+     "url": "https://note.com/kofu_match_lab/n/n958217dca278",
+     "source": "甲府を考える｜試合とデータ"
+    },
+    {
+     "title": "アルビレックス新潟 後半だけで今季最多5ゴール 甲府に5対3で勝利 3連勝で首位キープ",
+     "url": "https://article.auone.jp/8830d87a-9b51-4498-bc1c-369961df423b",
+     "source": "au Webポータル"
+    }
+   ],
+   "image": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/ce99338449cf67cf9dcdc3984ab6b5c012cc4373.png"
+  },
+  "second": null,
+  "briefs": [
+   {
+    "headline": "クリスティアーノがフリーに 甲府在籍歴のある40歳",
+    "body": "柏、甲府、長崎、栃木に在籍したクリスティアーノがフリーになったと報じられた。来年1月に40歳を迎える。甲府との関わりについて、クラブからの発表はない。",
+    "links": [
+     {
+      "title": "柏レイソル・甲府・長崎・栃木に在籍。クリスティアーノがフリーに！来年1月に40歳",
+      "url": "https://www.chiba-tv.com/plus/detail/2026112274773",
+      "source": "千葉テレビ放送"
+     },
+     {
+      "title": "柏レイソル・甲府・長崎・栃木に在籍。クリスティアーノがフリーに！来年1月に40歳",
+      "url": "https://football-tribe.com/japan/2026/11/30/362050/",
+      "source": "Football Tribe"
+     }
+    ],
+    "image": "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1500105468636874395/origin_1.jpg"
+   }
+  ],
+  "rumors": [
+   {
+    "headline": "クリスの次は？ 元助っ人の復帰待望論",
+    "body": "超掲示板に、フリーになったクリスティアーノを再び獲得できないかとの書き込みが出ている。ウタカ、ヘナトもまだ所属が決まっていないのではとの投稿や、かつての外国人選手の復帰を望む声もあり、ウタカはナイジェリアに戻って自身のクラブを設立したとの返信もついた。クラブからの発表はなく、獲得の動きは明らかになっていない。",
+    "origin": "超掲示板",
+    "confidence": 2,
+    "links": [
+     {
+      "title": "超掲示板 921850",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=921850",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 921780",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=921780",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 921783",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=921783",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 921787",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=921787",
+      "source": "超掲示板"
+     },
+     {
+      "title": "柏レイソル・甲府・長崎・栃木に在籍。クリスティアーノがフリーに！来年1月に40歳",
+      "url": "https://www.chiba-tv.com/plus/detail/2026112274773",
+      "source": "千葉テレビ放送"
+     }
+    ],
+    "image": "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1500105468636874395/origin_1.jpg"
+   },
+   {
+    "headline": "4バックはあるか 導入するなら「中断明け以降」との見方",
+    "body": "超掲示板に、守備の立て直しへ4バックや前からのプレスに踏み切るべきだとの書き込みが出ている。一方で、仕込む時間がなく、導入するとしても中断明け以降だろうとの冷静な見方も並んだ。内田監督の4-3-3を見たいとの声や、小出をリベロで使う案もある。クラブからの発表はなく、システム変更の予定は明らかになっていない。",
+    "origin": "超掲示板",
+    "confidence": 2,
+    "links": [
+     {
+      "title": "超掲示板 921822",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=921822",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 921775",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=921775",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 921833",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=921833",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 921580",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=921580",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 921748",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=921748",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   },
+   {
+    "headline": "レンタルで守備とFWを補強？ 掲示板に他クラブ選手の名前",
+    "body": "超掲示板に、櫻川ソロモンや蓮川のレンタル獲得を望む書き込みや、出場機会が減っている柏のCB犬飼に来てほしいとの投稿が出ている。いずれも単発の書き込みで、クラブからの発表はなく、交渉の有無などの詳細は明らかになっていない。",
+    "origin": "超掲示板",
+    "confidence": 1,
+    "links": [
+     {
+      "title": "超掲示板 921764",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=921764",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 921840",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=921840",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   }
+  ],
+  "boards": [
+   {
+    "headline": "5ch甲府スレ：矛先は経営陣へ 「黒字」と経営委員会に不信",
+    "body": "5ch甲府スレは、チーム状況よりも経営体制を巡る書き込みが中心になった。黒字を出しながら強化や環境整備に投資してこなかったとの批判や、経営トップの手腕を疑う声が続き、行政が関わる経営委員会が機能しているのか、議事録を公開してほしいとの声も出ている。\nピッチ面では、前半戦で勝点12以下だったクラブが直近5年で全て降格しているというデータが話題になり、冬の補強に手を抜かず、必死さを見せてほしいとの訴えが出た。CBの戦力不足を指摘して補強を求める声や、3バックやセットプレーの守り方を見直すべきだとの注文もある。内田監督のもとで攻守は整ってきたが、DF陣が課題だとの見方も出ている。「J3」とだけ連投する書き込みも目立ち、全体としては諦めと怒りが混じった重い空気だ。",
+    "board": "5ch 甲府スレ",
+    "links": [
+     {
+      "title": "5ch 甲府スレ 203",
+      "url": "https://kizuna.5ch.io/test/read.cgi/soccer/1795597783/203",
+      "source": "5ch 甲府スレ"
+     },
+     {
+      "title": "5ch 甲府スレ 193",
+      "url": "https://kizuna.5ch.io/test/read.cgi/soccer/1795597783/193",
+      "source": "5ch 甲府スレ"
+     },
+     {
+      "title": "5ch 甲府スレ 191",
+      "url": "https://kizuna.5ch.io/test/read.cgi/soccer/1795597783/191",
+      "source": "5ch 甲府スレ"
+     },
+     {
+      "title": "5ch 甲府スレ 188",
+      "url": "https://kizuna.5ch.io/test/read.cgi/soccer/1795597783/188",
+      "source": "5ch 甲府スレ"
+     },
+     {
+      "title": "5ch 甲府スレ 180",
+      "url": "https://kizuna.5ch.io/test/read.cgi/soccer/1795597783/180",
+      "source": "5ch 甲府スレ"
+     }
+    ],
+    "image": null
+   },
+   {
+    "headline": "超掲示板：誤審への不満から「残留確率」と年内ホーム2戦へ",
+    "body": "前の号は新潟戦の審判や守備への不満が中心だったが、今回は誤審を言い訳にするのは見苦しいとの戒めが目立ち、視線は年内残りのホーム2戦、まず5日の鳥栖戦へ移った。\n新しく増えたのは残留確率の話題だ。AIの試算として2.5〜16％といった数字を挙げる投稿や、シミュレーション上で約3.36％とする投稿が並び、数字は参考にならない、最後まで足掻こうという反応と、もう終わったと感じるという反応に割れている。J3を見据えた準備を口にする声や、自嘲気味に「予習」と書く投稿もある。\n福元のJリーグ初ゴールや黒川の甲府初ゴールを祝う書き込み、新潟サポーターから届いた「必ず残留を」とのメッセージも見られた。DFの出来や起用を巡る批判と擁護の応酬もあり、選手を揶揄しないよう戒める声も出ている。全体としては、数字の重さを認めつつ、ホーム2連戦に望みをつなぐ空気だ。",
+    "board": "超掲示板",
+    "links": [
+     {
+      "title": "超掲示板 921594",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=921594",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 921714",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=921714",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 921685",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=921685",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 921673",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=921673",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 921600",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=921600",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   }
+  ],
+  "reads": [
+   {
+    "headline": "降格圏終了確率97.31％ 数字が映す最下位の現在地",
+    "body": "BEYOND THE SCOREが第20節を受けた分析を公開し、甲府が降格圏でシーズンを終える確率が97.31％と、分析開始以来最高になったと伝えている。「守っても勝てない。点を取っても勝てない」と書き出し、新潟に3-5で敗れて6連敗となった後半5失点の深層に迫る内容で、前節時点では96.64％だった。",
+    "links": [
+     {
+      "title": "降格圏終了確率97.31％、分析開始以来最高に。3得点しても勝てない甲府、後半5失点の深層【BEYOND THE SCORE｜第20節】",
+      "url": "https://note.com/beyondthescore/n/n02227811bbc2",
+      "source": "BEYOND THE SCORE"
+     },
+     {
+      "title": "降格圏終了確率96.64％。監督を替えても止まらない甲府の低迷――首位・新潟戦を前に100万回の残留シミュレーション【BEYOND THE SCORE｜第19節】",
+      "url": "https://note.com/beyondthescore/n/n0a08c58bf03d",
+      "source": "BEYOND THE SCORE"
+     }
+    ],
+    "image": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/0cff78282271e53859b6985d6cee01968fb6cc19.png"
+   }
+  ],
+  "editorial": "3点取っても勝てないとは、編集部の電卓も首をかしげている。掲示板では残留確率の数字が飛び交っているが、編集部としては数字よりも、5日のホームで勝ち点が積み上がる音を聞きたい。"
+ },
+ "news": [
+  {
+   "source": "Dosya Haber",
+   "title": "湘南FW石井久継が右大腿直筋肉離れ 甲府戦で負傷",
+   "url": "https://dosyahaber.com/post/ja-fbfc1a9a-17537384587494",
+   "published": "2026-11-30T23:18:00+09:00",
+   "image": "https://media1.dosyahaber.com/images/2026/11/1200/en-manchester-united-extend-bruno-ferna-4edcc5.webp"
+  },
+  {
+   "source": "千葉テレビ放送",
+   "title": "柏レイソル・甲府・長崎・栃木に在籍。クリスティアーノがフリーに！来年1月に40歳",
+   "url": "https://www.chiba-tv.com/plus/detail/2026112274773",
+   "published": "2026-11-30T21:03:36+09:00",
+   "image": "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1500105468636874395/origin_1.jpg"
+  },
+  {
+   "source": "Football Tribe",
+   "title": "柏レイソル・甲府・長崎・栃木に在籍。クリスティアーノがフリーに！来年1月に40歳",
+   "url": "https://football-tribe.com/japan/2026/11/30/362050/",
+   "published": "2026-11-30T20:48:00+09:00",
+   "image": "https://football-tribe.com/japan/wp-content/uploads/sites/23/2026/02/aflo_164127462.jpg"
+  },
+  {
+   "source": "湘南ベルマーレ公式サイト",
+   "title": "石井久継選手 負傷に関するお知らせ",
+   "url": "https://www.bellmare.co.jp/408716",
+   "published": "2026-11-30T19:55:17+09:00",
+   "image": "https://www.bellmare.co.jp/wp-content/uploads/2026/11/77_Hisatsugu-ISHII_MJs.jpg"
+  },
+  {
+   "source": "Yahoo!ニュース",
+   "title": "【26/27J2「第20節」新潟vs甲府「徹底分析」】首位・新潟“船越優蔵監督の采配ズバリ”、前半機能した最下位・甲府の守備を撃ち破る（1）（サッカー批評Web）",
+   "url": "https://news.yahoo.co.jp/articles/362d6b78fa4424af249e0bac1d4f4ff8515add9b",
+   "published": "2026-11-30T17:15:30+09:00",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00112364-soccerh-000-1-view.jpg?exp=10800"
+  },
+  {
+   "source": "サッカー批評Web",
+   "title": "【26/27J2「第20節」アルビレックス新潟vsヴァンフォーレ甲府「徹底分析」】新潟、甲府相手に“0-1→3-1→3-3→5-3”の派手なゲーム 首位ながらも「得失点＋3」の課題【戸塚啓のJ2のミカタ】(2) | 概要 | Jリーグ・国内 | ニュース",
+   "url": "https://soccerhihyo.futabanet.jp/articles/-/112368",
+   "published": "2026-11-30T17:15:00+09:00",
+   "image": "https://soccerhihyo.ismcdn.jp/mwimgs/d/5/1200wm/img_d5eddefa00e491319ffc4952905818441377691.jpg"
+  },
+  {
+   "source": "サッカー批評Web",
+   "title": "【26/27J2「第20節」アルビレックス新潟vsヴァンフォーレ甲府「徹底分析」】新潟、甲府相手に“0-1→3-1→3-3→5-3”の派手なゲーム 首位ながらも「得失点＋3」の課題【戸塚啓のJ2のミカタ】(2)",
+   "url": "https://soccerhihyo.futabanet.jp/articles/-/112368?page=1",
+   "published": "2026-11-30T17:15:00+09:00",
+   "image": "https://soccerhihyo.ismcdn.jp/mwimgs/d/5/1200wm/img_d5eddefa00e491319ffc4952905818441377691.jpg"
+  },
+  {
+   "source": "Yahoo!ニュース",
+   "title": "【明治安田J2リーグ】アルビが甲府との打ち合い制す 年内のホーム最終戦で5‐3（TeNYテレビ新潟）",
+   "url": "https://news.yahoo.co.jp/articles/e5385db694834000fc385dc073f2753486e90ff7",
+   "published": "2026-11-30T15:46:00+09:00",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-04374325-teny-000-3-view.jpg?exp=10800"
+  },
+  {
+   "source": "au Webポータル",
+   "title": "アルビレックス新潟 後半だけで今季最多5ゴール 甲府に5対3で勝利 3連勝で首位キープ",
+   "url": "https://article.auone.jp/8830d87a-9b51-4498-bc1c-369961df423b",
+   "published": "2026-11-30T15:38:32+09:00",
+   "image": "https://portal.auone.jp/media/thumbnails/2026/11/30/https___news_jp_i_1500023672837669429_w1200.webp"
+  },
+  {
+   "source": "Yahoo!ニュース",
+   "title": "アルビレックス新潟 後半だけで今季最多5ゴール 甲府に5対3で勝利 3連勝で首位キープ（ＢＳＮ新潟放送）",
+   "url": "https://news.yahoo.co.jp/articles/c37776b11fb9452c17126e32f2c4283e3ac835d7",
+   "published": "2026-11-30T15:36:18+09:00",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-23121925-ohbsn-000-1-view.jpg?exp=10800"
+  },
+  {
+   "source": "TBS NEWS DIG",
+   "title": "アルビレックス新潟 後半だけで今季最多5ゴール 甲府に5対3で勝利 3連勝で首位キープ",
+   "url": "https://newsdig.tbs.co.jp/articles/-/3121925",
+   "published": "2026-11-30T15:35:00+09:00",
+   "image": "https://newsdig.ismcdn.jp/mwimgs/8/4/1200w/img_84d9590a85b3248fbcde16caf68ff104411186.jpg"
+  },
+  {
+   "source": "Yahoo!ニュース",
+   "title": "【J2試合結果まとめ｜第20節】新潟が8ゴールの撃ち合いを制して首位固め！富山はGK平尾駿輝の劇的ヘッドで湘南を撃破｜Jリーグ（DAZN News）",
+   "url": "https://news.yahoo.co.jp/articles/42925f0ca05276ef55e1229430f8db30b7787fd6?source=rss",
+   "published": "2026-11-30T12:01:55+09:00",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00010013-dazn-000-1-view.jpg?exp=10800"
+  },
+  {
+   "source": "DAZN",
+   "title": "【J2試合結果まとめ｜第20節】新潟が8ゴールの撃ち合いを制して首位固め！富山はGK平尾駿輝の劇的ヘッドで湘南を撃破 ｜ Jリーグ",
+   "url": "https://www.dazn.com/ja-JP/news/%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC/2026-11-30-soccer-jleague-j2-match20/pojjbo4u529v128x5mw0gyu7t",
+   "published": "2026-11-30T12:00:27+09:00",
+   "image": null
+  },
+  {
+   "source": "タグマ！",
+   "title": "アルビレックス新潟×ヴァンフォーレ甲府：笠井のゴールは100-0に近いオフサイドポジションでは？ゲリアの得点？ワンタッチを見落としたか飛んだ？【審判批評】",
+   "url": "https://www4.targma.jp/fbrj/2026/11/30/post17101/",
+   "published": "2026-11-30T11:02:49+09:00",
+   "image": "https://www4.targma.jp/fbrj/wp-content/uploads/sites/5/2026/11/d5a0f8755466348117ba980da6fc8041.png"
+  },
+  {
+   "source": "au Webポータル",
+   "title": "20試合を消化…J1昇格争いが大混戦 首位新潟と2位富山は3差…上位陣が勝ち点差わずかで接近",
+   "url": "https://article.auone.jp/d8b85b70-d469-44c8-be85-f25d029839f9",
+   "published": "2026-11-30T05:41:24+09:00",
+   "image": "https://portal.auone.jp/media/thumbnails/2026/11/29/https___news_jp_i_1499873400599019928_w900.webp"
+  }
+ ],
+ "videos": [],
+ "failures": []
+}
