@@ -324,14 +324,14 @@ class CollectTest(unittest.TestCase):
             "news.google.com": GNEWS,
             "ventforet.jp/news/other/": OFFICIAL_ARTICLE,
             "ventforet.jp/news/team/": "<p>本文のみ</p>",
-            "ventforet.jp": globals()["OFFICIAL"],
+            "ventforet.jp": OFFICIAL,
             "hochi": HOCHI,
             "youtube": YOUTUBE,
             "note.com": NOTE,
             "blog.example/feed": BLOG_RSS,
             "blog.example": BLOG_ARTICLE,
             "subject.txt": SUBJECT,
-            "read.cgi": globals()["THREAD"],
+            "read.cgi": THREAD,
             "best-hit": CHO,
             "/day/": SCHEDULE,
             "/player/": PLAYERS,
@@ -340,11 +340,12 @@ class CollectTest(unittest.TestCase):
             if key in url:
                 if key in self.broken:
                     raise OSError("boom")
-                return body
+                return self.changed.get(key, body)
         raise AssertionError(url)
 
     def setUp(self):
         self.broken = set()
+        self.changed = {}
         self.headers = {}
         feeds = mock.patch.object(collect, "BLOG_FEEDS", ["https://blog.example/feed"])
         feeds.start()
@@ -472,9 +473,7 @@ class CollectTest(unittest.TestCase):
         self.assertTrue(self.run_collect()["boards"]["cho"])
 
     def test_list_page_without_items_is_reported(self):
-        global OFFICIAL
-        original, OFFICIAL = OFFICIAL, "<html>blocked</html>"
-        self.addCleanup(lambda: globals().update(OFFICIAL=original))
+        self.changed = {"ventforet.jp": "<html>blocked</html>"}
         self.assertEqual(self.run_collect()["failures"], ["クラブ公式"])
 
     def test_broken_subject_reports_5ch(self):
@@ -482,10 +481,32 @@ class CollectTest(unittest.TestCase):
         self.assertEqual(self.run_collect()["failures"], ["5ch"])
 
     def test_thread_without_posts_reports_5ch(self):
-        global THREAD
-        original, THREAD = THREAD, "<html>markup changed</html>"
-        self.addCleanup(lambda: globals().update(THREAD=original))
+        self.changed = {"read.cgi": "<html>markup changed</html>"}
         self.assertEqual(self.run_collect()["failures"], ["5ch"])
+
+    def test_subject_without_kofu_thread_reports_5ch(self):
+        self.changed = {"subject.txt": "1794368995.dat<>移籍・レンタル・戦力外「ら」スレ Part17978 (461)\n"}
+        self.assertEqual(self.run_collect()["failures"], ["5ch"])
+
+    def test_hochi_page_without_articles_is_reported(self):
+        self.changed = {"hochi": "<html>markup changed</html>"}
+        self.assertEqual(self.run_collect()["failures"], ["スポーツ報知"])
+
+    def test_cho_page_without_posts_is_reported(self):
+        self.changed = {"best-hit": "<html>markup changed</html>"}
+        self.assertEqual(self.run_collect()["failures"], ["超掲示板"])
+
+    def test_schedule_without_standings_is_reported(self):
+        self.changed = {"/day/": "<html>markup changed</html>"}
+        self.assertEqual(self.run_collect()["failures"], ["Jリーグ公式"])
+
+    def test_player_page_without_players_is_reported(self):
+        self.changed = {"/player/": "<html>markup changed</html>"}
+        self.assertEqual(self.run_collect()["failures"], ["Jリーグ公式の選手一覧"])
+
+    def test_schedule_survives_broken_player_page(self):
+        self.broken = {"/player/"}
+        self.assertEqual(self.run_collect()["club"]["rank"], 20)
 
 
 if __name__ == "__main__":
