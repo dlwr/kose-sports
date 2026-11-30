@@ -496,6 +496,14 @@ class CollectTest(unittest.TestCase):
         self.changed = {"best-hit": "<html>markup changed</html>"}
         self.assertEqual(self.run_collect()["failures"], ["超掲示板"])
 
+    def test_cho_posts_beyond_page_limit_are_reported(self):
+        with mock.patch.object(collect, "CHO_MAX_PAGES", 1):
+            self.assertEqual(self.run_collect()["failures"], ["超掲示板の古い投稿"])
+
+    def test_cho_posts_are_kept_at_page_limit(self):
+        with mock.patch.object(collect, "CHO_MAX_PAGES", 1):
+            self.assertEqual([p["no"] for p in self.run_collect()["boards"]["cho"]], [906571])
+
     def test_schedule_without_standings_is_reported(self):
         self.changed = {"/day/": "<html>markup changed</html>"}
         self.assertEqual(self.run_collect()["failures"], ["Jリーグ公式"])
