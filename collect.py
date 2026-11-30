@@ -362,7 +362,14 @@ def collect(now, fetch=fetch, sleep=time.sleep, since=None):
 
     def five_ch():
         keys = parse_subject(fetch(SUBJECT_URL, "cp932"))
-        thread = lambda key: parse_5ch(fetch(THREAD_URL.format(key), "cp932"), key)
+
+        def thread(key):
+            html = fetch(THREAD_URL.format(key), "cp932")
+            posts = parse_5ch(html, key)
+            if not posts:
+                raise ValueError(f"no posts in {len(html)} chars: {html[:200]!r}")
+            return posts
+
         keywords = ["甲府", "ヴァンフォーレ", *club["players"]]
         return {
             "kofu5ch": [p for key in keys["kofu5ch"] for p in thread(key)],

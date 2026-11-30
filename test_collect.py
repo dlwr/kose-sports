@@ -331,7 +331,7 @@ class CollectTest(unittest.TestCase):
             "blog.example/feed": BLOG_RSS,
             "blog.example": BLOG_ARTICLE,
             "subject.txt": SUBJECT,
-            "read.cgi": THREAD,
+            "read.cgi": globals()["THREAD"],
             "best-hit": CHO,
             "/day/": SCHEDULE,
             "/player/": PLAYERS,
@@ -479,6 +479,12 @@ class CollectTest(unittest.TestCase):
 
     def test_broken_subject_reports_5ch(self):
         self.broken = {"subject.txt"}
+        self.assertEqual(self.run_collect()["failures"], ["5ch"])
+
+    def test_thread_without_posts_reports_5ch(self):
+        global THREAD
+        original, THREAD = THREAD, "<html>markup changed</html>"
+        self.addCleanup(lambda: globals().update(THREAD=original))
         self.assertEqual(self.run_collect()["failures"], ["5ch"])
 
 
