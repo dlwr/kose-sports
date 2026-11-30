@@ -222,9 +222,9 @@ def parse_subject(txt):
 
 def parse_5ch(html, key):
     pattern = (
-        r'<div id="(\d+)"[^>]*class="clear post">.*?<span class="date">'
-        r"(\d+)/(\d+)/(\d+)\(.\) (\d+):(\d+):(\d+)[^<]*</span>.*?"
-        r'<div class="post-content">(.*?)</div></div>'
+        r'<div id="(\d+)"[^>]*class="clear post"[^>]*>.*?<time class="date"[^>]*>'
+        r"(\d+)/(\d+)/(\d+)\(.\) (\d+):(\d+):(\d+)[^<]*</time>.*?"
+        r'<div class="post-content"[^>]*>(.*?)</div></div>'
     )
     posts = []
     for no, y, mo, d, h, mi, s, body in re.findall(pattern, html, re.S):
@@ -362,7 +362,14 @@ def collect(now, fetch=fetch, sleep=time.sleep, since=None):
 
     def five_ch():
         keys = parse_subject(fetch(SUBJECT_URL, "cp932"))
-        thread = lambda key: parse_5ch(fetch(THREAD_URL.format(key), "cp932"), key)
+
+        def thread(key):
+            html = fetch(THREAD_URL.format(key), "cp932")
+            posts = parse_5ch(html, key)
+            if not posts:
+                raise ValueError(f"no posts in {len(html)} chars: {html[:200]!r}")
+            return posts
+
         keywords = ["甲府", "ヴァンフォーレ", *club["players"]]
         return {
             "kofu5ch": [p for key in keys["kofu5ch"] for p in thread(key)],

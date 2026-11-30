@@ -86,10 +86,12 @@ SUBJECT = """1794368995.dat<>移籍・レンタル・戦力外「ら」スレ Pa
 
 def post_5ch(no, date, body):
     return (
-        f'<div id="{no}" data-date="NG" data-userid="ID:x" data-id="{no}" class="clear post"><div class="post-header">'
-        f'<span class="postid">{no}</span><input type="hidden" name="date" value="{date}">'
-        f'<span class="date">{date}</span><span class="uid">ID:x</span></div>'
-        f'<div class="post-content"> {body} </div></div>'
+        f'<div id="{no}" data-date="NG" data-userid="ID:x" data-id="{no}" class="clear post" itemprop="comment" itemscope="">'
+        f'<div open="" class="post-header"><input type="hidden" name="date" value="{date}">'
+        f'<button type="button" class="postid">{no}</button><span class="post-meta">'
+        f'<time class="date" itemprop="datePublished" datetime="2026-11-10T11:14:29.72+09:00">{date}</time>'
+        f'<button type="button" class="uid" disabled="">ID:x</button></span></div>'
+        f'<div class="post-content" itemprop="text"> {body} </div></div>'
     )
 
 
@@ -329,7 +331,7 @@ class CollectTest(unittest.TestCase):
             "blog.example/feed": BLOG_RSS,
             "blog.example": BLOG_ARTICLE,
             "subject.txt": SUBJECT,
-            "read.cgi": THREAD,
+            "read.cgi": globals()["THREAD"],
             "best-hit": CHO,
             "/day/": SCHEDULE,
             "/player/": PLAYERS,
@@ -477,6 +479,12 @@ class CollectTest(unittest.TestCase):
 
     def test_broken_subject_reports_5ch(self):
         self.broken = {"subject.txt"}
+        self.assertEqual(self.run_collect()["failures"], ["5ch"])
+
+    def test_thread_without_posts_reports_5ch(self):
+        global THREAD
+        original, THREAD = THREAD, "<html>markup changed</html>"
+        self.addCleanup(lambda: globals().update(THREAD=original))
         self.assertEqual(self.run_collect()["failures"], ["5ch"])
 
 
