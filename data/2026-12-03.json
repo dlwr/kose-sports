@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "collected_at": "2026-12-03T01:29:55.661784+09:00",
+ "collected_at": "2026-12-03T06:01:08.540246+09:00",
  "club": {
   "record": "3勝3分14敗",
   "rank": 20,
@@ -27,6 +27,20 @@
  },
  "news": [
   {
+   "source": "ｄメニューニュース",
+   "title": "【今日のJリーグ】11月21日 2026/27明治安田Jリーグのキックオフ時間・放送予定・対戦カードは？",
+   "url": "https://topics.smt.docomo.ne.jp/article/footballchannel/sports/footballchannel-1057171?page=2",
+   "published": "2026-12-03T03:26:07+09:00",
+   "image": "https://img.topics.smt.news.goo.ne.jp/picture/footballchannel/m_footballchannel-1057171.jpg"
+  },
+  {
+   "source": "サッカーマガジンWEB",
+   "title": "【新潟】ひとたび崩れると、歯止めが利かない。まさかの乱戦に、首位を走るチームの心臓、白井永地は何を思う (2/2)",
+   "url": "https://soccermagazine.jp/j2/17879821/p2",
+   "published": "2026-12-03T02:00:20+09:00",
+   "image": "https://d1uzk9o9cg136f.cloudfront.net/f/16783519/rc/2026/12/02/180eafccfd23cef6acc19abd00957f9761b6a267_xlarge.jpg"
+  },
+  {
    "source": "クラブ公式",
    "title": "２０２６／２７明治安田Ｊ２リーグ 第21節 サガン鳥栖戦のお知らせ",
    "url": "https://www.ventforet.jp/news/match/525757",
@@ -48,11 +62,11 @@
    "image": "https://www3.targma.jp/yamanashi/wp-content/uploads/sites/8/2026/12/5T4A3572.jpg"
   },
   {
-   "source": "Yahoo!ニュース",
-   "title": "【新潟】ひとたび崩れると、歯止めが利かない。まさかの乱戦に、首位を走るチームの心臓、白井永地は何を思う",
-   "url": "https://news.yahoo.co.jp/articles/902c277ced5fc51e976da5c2cc68e64cfd5a43f3",
-   "published": "2026-12-02T22:41:00+09:00",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00010000-soccerm-000-1-view.jpg?exp=10800"
+   "source": "サッカーマガジンWEB",
+   "title": "【新潟】ひとたび崩れると、歯止めが利かない。まさかの乱戦に、首位を走るチームの心臓、白井永地は何を思う (1/2)",
+   "url": "https://soccermagazine.jp/j2/17879821",
+   "published": "2026-12-02T23:02:39+09:00",
+   "image": "https://d1uzk9o9cg136f.cloudfront.net/f/16783519/rc/2026/12/02/180eafccfd23cef6acc19abd00957f9761b6a267_xlarge.jpg"
   },
   {
    "source": "ｄメニューニュース",
@@ -78,6 +92,7 @@
  ],
  "videos": [],
  "failures": [
+  "k1968k.blog106.fc2.com",
   "要約"
  ]
 }
