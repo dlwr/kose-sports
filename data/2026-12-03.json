@@ -1,0 +1,83 @@
+{
+ "date": "2026-12-03",
+ "collected_at": "2026-12-03T01:29:55.661784+09:00",
+ "club": {
+  "record": "3勝3分14敗",
+  "rank": 20,
+  "league": "明治安田Ｊ２リーグ",
+  "next": {
+   "date": "2026-12-05",
+   "round": "第21節",
+   "time": "14:00",
+   "opponent": "サガン鳥栖",
+   "home": true,
+   "venue": "ＪＩＴ　リサイクルインク　スタジアム"
+  }
+ },
+ "digest": {
+  "closed": false,
+  "links_only": true,
+  "top": null,
+  "second": null,
+  "briefs": [],
+  "rumors": [],
+  "boards": [],
+  "reads": [],
+  "editorial": ""
+ },
+ "news": [
+  {
+   "source": "クラブ公式",
+   "title": "２０２６／２７明治安田Ｊ２リーグ 第21節 サガン鳥栖戦のお知らせ",
+   "url": "https://www.ventforet.jp/news/match/525757",
+   "published": "2026-12-02T23:59:00+09:00",
+   "image": "https://cdn.www.ventforet.jp/uploads/89c09a430f90e596baa02044818440ded18dd3d6/original.png"
+  },
+  {
+   "source": "クラブ公式",
+   "title": "ホームゲーム時におけるシャトルバス運賃改定のお知らせ",
+   "url": "https://www.ventforet.jp/news/match/525758",
+   "published": "2026-12-02T23:59:00+09:00",
+   "image": null
+  },
+  {
+   "source": "タグマ！",
+   "title": "無料記事「気になる練習生」【練習場から】 : 山梨フットボール",
+   "url": "https://www3.targma.jp/yamanashi/2026/12/02/post31515/",
+   "published": "2026-12-02T23:55:52+09:00",
+   "image": "https://www3.targma.jp/yamanashi/wp-content/uploads/sites/8/2026/12/5T4A3572.jpg"
+  },
+  {
+   "source": "Yahoo!ニュース",
+   "title": "【新潟】ひとたび崩れると、歯止めが利かない。まさかの乱戦に、首位を走るチームの心臓、白井永地は何を思う",
+   "url": "https://news.yahoo.co.jp/articles/902c277ced5fc51e976da5c2cc68e64cfd5a43f3",
+   "published": "2026-12-02T22:41:00+09:00",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00010000-soccerm-000-1-view.jpg?exp=10800"
+  },
+  {
+   "source": "ｄメニューニュース",
+   "title": "J2第20節をデータで振り返る…首位新潟は失点30でリーグ4番目の多さ、2位に浮上の富山は19失点",
+   "url": "https://topics.smt.docomo.ne.jp/amp/article/sportsbull/sports/sportsbull-2468443",
+   "published": "2026-12-02T12:08:00+09:00",
+   "image": "https://img.topics.smt.news.goo.ne.jp/picture/sportsbull/m_sportsbull-2468443.jpg"
+  },
+  {
+   "source": "Excite エキサイト",
+   "title": "J2第20節をデータで振り返る…首位新潟は失点30でリーグ4番目の多さ、2位に浮上の富山は19失点",
+   "url": "http://www.excite.co.jp/news/article/sportsbull_2468443/",
+   "published": "2026-12-02T12:08:00+09:00",
+   "image": null
+  },
+  {
+   "source": "Howl.Link",
+   "title": "ヴァンフォーレ おしろらんど (@oshiro_asuka) on X",
+   "url": "https://t.co/hNgnh50tww",
+   "published": "2026-12-02T10:00:33+09:00",
+   "image": null
+  }
+ ],
+ "videos": [],
+ "failures": [
+  "要約"
+ ]
+}
