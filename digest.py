@@ -167,15 +167,16 @@ def validate(raw, index):
 def call_claude(system, user):
     import anthropic
 
-    response = anthropic.Anthropic().beta.messages.create(
+    with anthropic.Anthropic().beta.messages.stream(
         model=MODEL,
-        max_tokens=16000,
+        max_tokens=64000,
         betas=["server-side-fallback-2026-07-01"],
         fallbacks="default",
         system=system,
         messages=[{"role": "user", "content": user}],
         output_config={"format": {"type": "json_schema", "schema": SCHEMA}},
-    )
+    ) as stream:
+        response = stream.get_final_message()
     if response.stop_reason != "end_turn":
         raise RuntimeError(f"stop_reason={response.stop_reason}")
     print(f"usage: {response.usage.input_tokens} in / {response.usage.output_tokens} out", file=sys.stderr)
