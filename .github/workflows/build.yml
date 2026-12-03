@@ -21,6 +21,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      summary_failed: ${{ steps.check.outputs.summary_failed }}
     steps:
       - uses: actions/checkout@v7
       - uses: jdx/mise-action@v5
@@ -42,6 +44,12 @@ jobs:
           git add data
           git commit -m "$today 号" || true
           git push
+      - id: check
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: |
+          today=$(TZ=Asia/Tokyo date +%F)
+          jq -e '.failures | index("要約")' "data/$today.json" >/dev/null && failed=true || failed=false
+          echo "summary_failed=$failed" >> "$GITHUB_OUTPUT"
       - if: github.event_name != 'schedule' && github.event_name != 'workflow_dispatch'
         run: python build.py --render-only
       - uses: actions/upload-pages-artifact@v5
@@ -58,3 +66,7 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v5
+      - if: needs.build.outputs.summary_failed == 'true'
+        run: |
+          echo "::error::要約を作れなかった"
+          exit 1
