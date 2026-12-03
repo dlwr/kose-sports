@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "collected_at": "2026-12-03T06:01:08.540246+09:00",
+ "collected_at": "2026-12-03T15:37:45.154921+09:00",
  "club": {
   "record": "3勝3分14敗",
   "rank": 20,
@@ -16,16 +16,303 @@
  },
  "digest": {
   "closed": false,
-  "links_only": true,
-  "top": null,
-  "second": null,
-  "briefs": [],
-  "rumors": [],
-  "boards": [],
-  "reads": [],
-  "editorial": ""
+  "links_only": false,
+  "top": {
+   "headline": "練習場に「気になる練習生」 鳥栖戦を前に注目",
+   "body": "山梨フットボール(タグマ!)が2日夜、練習場から「気になる練習生」と題した無料記事を公開した。写真付きで練習場の様子を伝えている。\n練習参加の選手の加入などについて、クラブからの発表はなく、詳細は明らかになっていない。\n甲府は3勝3分14敗で20位。5日14時から、ホームで第21節のサガン鳥栖戦に臨む。クラブは試合のお知らせを公式に出している。",
+   "links": [
+    {
+     "title": "無料記事「気になる練習生」【練習場から】 : 山梨フットボール",
+     "url": "https://www3.targma.jp/yamanashi/2026/12/02/post31515/",
+     "source": "タグマ！"
+    },
+    {
+     "title": "２０２６／２７明治安田Ｊ２リーグ 第21節 サガン鳥栖戦のお知らせ",
+     "url": "https://www.ventforet.jp/news/match/525757",
+     "source": "クラブ公式"
+    }
+   ],
+   "image": "https://www3.targma.jp/yamanashi/wp-content/uploads/sites/8/2026/12/5T4A3572.jpg"
+  },
+  "second": {
+   "headline": "ホーム戦のシャトルバス、運賃改定",
+   "body": "クラブは2日、ホームゲーム時におけるシャトルバスの運賃を改定すると公式に発表した。\n改定の詳細は公式発表を参照されたい。5日にはホームで鳥栖戦が組まれており、バスで来場する人は事前に確認しておきたい。",
+   "links": [
+    {
+     "title": "ホームゲーム時におけるシャトルバス運賃改定のお知らせ",
+     "url": "https://www.ventforet.jp/news/match/525758",
+     "source": "クラブ公式"
+    }
+   ],
+   "image": null
+  },
+  "briefs": [
+   {
+    "headline": "電動で走れ! キックボードと電動自転車に試乗会",
+    "body": "クラブは、山梨県協働による電動キックボード・電動アシスト自転車のシェアリングサービス実証事業と、その試乗会の実施を公式に発表した。詳細は発表内容を参照されたい。",
+    "links": [
+     {
+      "title": "一般社団法人ヴァンフォーレスポーツクラブ 山梨県協働「電動キックボード・電動アシスト自転車のシェアリングサービス実証事業」、および試乗会実施のお知らせ",
+      "url": "https://www.ventforet.jp/news/match/525759",
+      "source": "クラブ公式"
+     }
+    ],
+    "image": "https://cdn.www.ventforet.jp/uploads/e5649cc515e97f245f1f3b0ad46e1dd78e8949c9/original.jpg"
+   }
+  ],
+  "rumors": [
+   {
+    "headline": "内藤大和に柏と広島の名 掲示板は「根拠なし」の声も",
+    "body": "超掲示板に、内藤大和にJ1の柏レイソルと広島がオファーを出したとの書き込みが出ている。柏が合うとの声や、海外移籍が濃厚との投稿もある。一方で、オファー情報はどこにも見当たらないとして、根拠のない書き込みだと疑う声もある。クラブからの発表はなく、オファーの有無などは明らかになっていない。",
+    "origin": "超掲示板",
+    "confidence": 2,
+    "links": [
+     {
+      "title": "超掲示板 922259",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=922259",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 922264",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=922264",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 922260",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=922260",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 922159",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=922159",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 922111",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=922111",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   },
+   {
+    "headline": "志村ぼんが練習参加? アカデミー出身の獲得を望む声",
+    "body": "超掲示板に、志村ぼんが練習に参加しているとの書き込みが相次いでいる。獲得を求める声が多く、アカデミー出身者を取らないなら下部組織の意味がないとの意見もある。小林岩魚と経歴や利き足、サイズが重なるとの指摘や、岩魚が契約満了なら入れ替えになるとの見方もある。クラブからの発表はなく、獲得の動きは明らかになっていない。",
+    "origin": "超掲示板",
+    "confidence": 2,
+    "links": [
+     {
+      "title": "超掲示板 922175",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=922175",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 922178",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=922178",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 922229",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=922229",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 922199",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=922199",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 922272",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=922272",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   },
+   {
+    "headline": "伊藤彰氏の甲府復帰論 長崎の動向に注目する声",
+    "body": "5ちゃんねると超掲示板に、伊藤彰氏が来季、甲府の監督に復帰するのではないかとの書き込みが出ている。長崎の監督交代を受けた見方として語られている。クラブからの発表はなく、監督人事の詳細は明らかになっていない。",
+    "origin": "5ch 甲府スレ・超掲示板",
+    "confidence": 2,
+    "links": [
+     {
+      "title": "5ch 甲府スレ 234",
+      "url": "https://kizuna.5ch.io/test/read.cgi/soccer/1795597783/234",
+      "source": "5ch 甲府スレ"
+     },
+     {
+      "title": "超掲示板 922069",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=922069",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 922075",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=922075",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 922089",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=922089",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   },
+   {
+    "headline": "冬の補強は現有戦力で? 強化部交代で白紙の見方",
+    "body": "超掲示板に、森強化部長への交代でこれまでの補強の検討が白紙になり、ウィンターブレイクまでは現有戦力で臨むのではないかとの推測が出ている。クラブは何も動かないとの嘆きや、約1カ月前の声明にあった補強の交渉の進み具合を疑う声も並ぶ。クラブからの発表はなく、補強の動きは明らかになっていない。",
+    "origin": "超掲示板",
+    "confidence": 1,
+    "links": [
+     {
+      "title": "超掲示板 922189",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=922189",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 922245",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=922245",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 922152",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=922152",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   },
+   {
+    "headline": "安田と末木、練習でボールを蹴る姿",
+    "body": "超掲示板に、安田虎士朗と末木裕也が練習でボールを蹴っているとの書き込みがある。安田の復帰を待つ声も出ている。クラブからの発表はなく、詳細は明らかになっていない。",
+    "origin": "超掲示板",
+    "confidence": 1,
+    "links": [
+     {
+      "title": "超掲示板 922263",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=922263",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 922193",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=922193",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   }
+  ],
+  "boards": [
+   {
+    "headline": "5ch甲府スレ:矛先は県民と行政、他クラブとの比較へ",
+    "body": "前の号は内藤売却とJ3への覚悟が目立ったが、今回は経営批判の矛先が県民や行政、スポンサー対応へ広がった。山梨に限った経営で県外スポンサーを生かせなかったとの指摘や、強化への投資不足を嘆く声が続く。富山の社長が優秀だと持ち上げて比較する書き込みもある。\n新しく増えたのはJ3の先例の話題だ。J2から落ちた松本や群馬の現状を挙げ、降格すれば同じ道をたどりかねないと心配する声と、いずれは復活できるとの見方が並ぶ。内藤は売りどきだとの投稿もあった。全体としては、怒りと諦めが混じった重い空気が続いている。",
+    "board": "5ch 甲府スレ",
+    "links": [
+     {
+      "title": "5ch 甲府スレ 247",
+      "url": "https://kizuna.5ch.io/test/read.cgi/soccer/1795597783/247",
+      "source": "5ch 甲府スレ"
+     },
+     {
+      "title": "5ch 甲府スレ 236",
+      "url": "https://kizuna.5ch.io/test/read.cgi/soccer/1795597783/236",
+      "source": "5ch 甲府スレ"
+     },
+     {
+      "title": "5ch 甲府スレ 227",
+      "url": "https://kizuna.5ch.io/test/read.cgi/soccer/1795597783/227",
+      "source": "5ch 甲府スレ"
+     },
+     {
+      "title": "5ch 甲府スレ 232",
+      "url": "https://kizuna.5ch.io/test/read.cgi/soccer/1795597783/232",
+      "source": "5ch 甲府スレ"
+     },
+     {
+      "title": "5ch 甲府スレ 226",
+      "url": "https://kizuna.5ch.io/test/read.cgi/soccer/1795597783/226",
+      "source": "5ch 甲府スレ"
+     }
+    ],
+    "image": null
+   },
+   {
+    "headline": "超掲示板:去就の噂から「動かないクラブ」への不満と練習参加者へ",
+    "body": "前の号はFW補強と内藤の去就が中心だったが、今回は、クラブが動いていないことへの不満が前面に出た。強化部長の交代で補強が止まっているとの見方や、約1カ月前の声明との落差を指摘する書き込みが目立つ。内藤の移籍先として柏や広島の名が出たが、ソースがないとの指摘も強い。\n新しく増えたのは、練習参加者の話題だ。志村ぼんの練習参加に獲得を望む声が集まった。前澤拓城の記事に期待する書き込みもある。福井の長期離脱でCBの不安を訴える声は残る。\n鳥栖戦には、内田監督に約1週間の準備期間があることを前向きに捉え、年内の残り2試合に望みをかける声も出た。全体としては、不満が渦巻きつつ、まず勝ちたいとの空気だ。",
+    "board": "超掲示板",
+    "links": [
+     {
+      "title": "超掲示板 922245",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=922245",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 922189",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=922189",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 922152",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=922152",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 922259",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=922259",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 922260",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=922260",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   }
+  ],
+  "reads": [
+   {
+    "headline": "難敵・鳥栖に挑む小瀬 週末の同時開催を占う",
+    "body": "Katsunumarines代表のRIHOさんが、週末の小瀬での同時開催を占うブログを公開した。2学期はまだ1勝しかしていないとして、難敵の鳥栖に挑む甲府の姿を描いている。",
+    "links": [
+     {
+      "title": "市民全員LBA～週末の小瀬同時開催を占う～",
+      "url": "https://note.com/shirai244/n/n54a4d1c91ca2",
+      "source": "Katsunumarines代表RIHO"
+     }
+    ],
+    "image": "https://assets.st-note.com/production/uploads/images/344083569/rectangle_large_type_2_e4e619d090050fdf8b92d3b54281693e.png?width=800"
+   },
+   {
+    "headline": "鳥栖はどんな相手か 甲府目線のプレビュー",
+    "body": "J2向上委員会甲府支部が、甲府目線で鳥栖を分析している。鳥栖は第20節終了時点で9勝3分8敗の10位で、首位との差は小さくないが、シーズンはまだ半分を過ぎたばかりだと書いている。",
+    "links": [
+     {
+      "title": "【2026/27J2】サガン鳥栖プレビュー【甲府目線】",
+      "url": "https://note.com/j2stats/n/na55f9481eb83",
+      "source": "J2向上委員会甲府支部"
+     }
+    ],
+    "image": "https://assets.st-note.com/production/uploads/images/343192836/rectangle_large_type_2_7b78ab9792f5209a6395c05f43c344e8.jpeg?width=800"
+   }
+  ],
+  "editorial": "運賃は改定され、練習場には気になる練習生。紙面はにぎやかでも、順位表だけがじっとして動かないのが編集部の悩みだ。まずは5日の鳥栖戦、小瀬で期待を一つ形にしてほしい。"
  },
  "news": [
+  {
+   "source": "クラブ公式",
+   "title": "一般社団法人ヴァンフォーレスポーツクラブ 山梨県協働「電動キックボード・電動アシスト自転車のシェアリングサービス実証事業」、および試乗会実施のお知らせ",
+   "url": "https://www.ventforet.jp/news/match/525759",
+   "published": "2026-12-03T23:59:00+09:00",
+   "image": "https://cdn.www.ventforet.jp/uploads/e5649cc515e97f245f1f3b0ad46e1dd78e8949c9/original.jpg"
+  },
+  {
+   "source": "フットボールチャンネル",
+   "title": "鹿島アントラーズ｜順位・順位推移・試合日程・結果【2026/27】",
+   "url": "https://www.footballchannel.jp/2026/12/03/post991935/",
+   "published": "2026-12-03T08:37:00+09:00",
+   "image": "https://www.footballchannel.jp/wordpress/assets/2025/11/20251126_kashima.jpg"
+  },
   {
    "source": "ｄメニューニュース",
    "title": "【今日のJリーグ】11月21日 2026/27明治安田Jリーグのキックオフ時間・放送予定・対戦カードは？",
@@ -67,32 +354,8 @@
    "url": "https://soccermagazine.jp/j2/17879821",
    "published": "2026-12-02T23:02:39+09:00",
    "image": "https://d1uzk9o9cg136f.cloudfront.net/f/16783519/rc/2026/12/02/180eafccfd23cef6acc19abd00957f9761b6a267_xlarge.jpg"
-  },
-  {
-   "source": "ｄメニューニュース",
-   "title": "J2第20節をデータで振り返る…首位新潟は失点30でリーグ4番目の多さ、2位に浮上の富山は19失点",
-   "url": "https://topics.smt.docomo.ne.jp/amp/article/sportsbull/sports/sportsbull-2468443",
-   "published": "2026-12-02T12:08:00+09:00",
-   "image": "https://img.topics.smt.news.goo.ne.jp/picture/sportsbull/m_sportsbull-2468443.jpg"
-  },
-  {
-   "source": "Excite エキサイト",
-   "title": "J2第20節をデータで振り返る…首位新潟は失点30でリーグ4番目の多さ、2位に浮上の富山は19失点",
-   "url": "http://www.excite.co.jp/news/article/sportsbull_2468443/",
-   "published": "2026-12-02T12:08:00+09:00",
-   "image": null
-  },
-  {
-   "source": "Howl.Link",
-   "title": "ヴァンフォーレ おしろらんど (@oshiro_asuka) on X",
-   "url": "https://t.co/hNgnh50tww",
-   "published": "2026-12-02T10:00:33+09:00",
-   "image": null
   }
  ],
  "videos": [],
- "failures": [
-  "k1968k.blog106.fc2.com",
-  "要約"
- ]
+ "failures": []
 }
