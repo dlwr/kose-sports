@@ -1,0 +1,394 @@
+{
+ "date": "2026-12-07",
+ "collected_at": "2026-12-07T06:01:08.780810+09:00",
+ "club": {
+  "record": "3勝3分15敗",
+  "rank": 20,
+  "league": "明治安田Ｊ２リーグ",
+  "next": {
+   "date": "2026-12-12",
+   "round": "第22節",
+   "time": "13:30",
+   "opponent": "ブラウブリッツ秋田",
+   "home": true,
+   "venue": "ＪＩＴ　リサイクルインク　スタジアム"
+  }
+ },
+ "digest": {
+  "closed": false,
+  "links_only": false,
+  "top": {
+   "headline": "最下位甲府、鳥栖に1-3 7連敗で3勝3分15敗",
+   "body": "ヴァンフォーレ甲府は5日、ホームで行われた明治安田J2第21節でサガン鳥栖に1-3で敗れた。髙橋利樹にハットトリックを許し、7連敗。3勝3分15敗で最下位の20位に変わりはない。\n\n勝った鳥栖は今季初の3連勝で暫定8位に浮上した。決めた髙橋は28歳のFW。甲府は最後まで反撃の糸口を探ったが、勝ち点には結びつかなかった。\n\nスタンドでは、勝利を信じて歌い続ける甲府サポーターの姿があった。次戦は12日13時30分から、ホームで第22節のブラウブリッツ秋田戦が行われる。",
+   "links": [
+    {
+     "title": "【画像】勝利を信じて歌い続けたヴァンフォーレ甲府サポーター",
+     "url": "https://www.soccerdigestweb.com/topics_detail9/",
+     "source": "サッカーダイジェストWeb"
+    },
+    {
+     "title": "【J2順位表】首位新潟“今季初4連勝” 仙台2位浮上 富山と大宮の“上位対決”は3－3ドロー 最下位甲府は“7連敗”光見えず＜第21節＞（2026年12月5日掲載）",
+     "url": "https://news.ntv.co.jp/category/sports/80c1dc286ec24f86a53011b1b8708a4d",
+     "source": "日テレNEWS NNN"
+    },
+    {
+     "title": "サッカーＪ２：サガン鳥栖のＦＷ高橋利樹選手がハットトリック、ヴァンフォーレ甲府に３―１で３連勝",
+     "url": "https://www.yomiuri.co.jp/local/kyushu/news/20261206-GYS1T00052/",
+     "source": "読売新聞"
+    },
+    {
+     "title": "サガン鳥栖が甲府に3-1、髙橋利樹がハットトリックで今季初の3連勝 | スポーツ | 佐賀県のニュース",
+     "url": "https://www.saga-s.co.jp/articles/-/1844704",
+     "source": "佐賀新聞"
+    },
+    {
+     "title": "髙橋利樹、甲府戦でハットトリック サガン鳥栖がリーグ今季初の3連勝で暫定8位、28歳FWの経歴",
+     "url": "https://mediadogs.jp/2026/12/06/takahashi-toshiki-hat-trick-tosu/",
+     "source": "https://mediadogs.jp/"
+    }
+   ],
+   "image": "https://www.soccerdigestweb.com/files/topics/200297_ext_01_0.jpg"
+  },
+  "second": null,
+  "briefs": [],
+  "rumors": [
+   {
+    "headline": "13日の感謝デーで「重大発表」? 補強やキャンプ地の予想も",
+    "body": "超掲示板に、13日のヴァンクラブ感謝デーで何らかの重大発表があるのではないかとの書き込みが複数出ている。補強選手の名前や監督の交渉を挙げる予想、キャンプ地を予想する投稿もあるが、いずれも根拠は示されていない。一方で、説明などあるはずがなく、補強をにおわせて場を収めるだけだろうとの冷めた見方もある。クラブからの発表はなく、内容は明らかになっていない。",
+    "origin": "超掲示板の複数の書き込み",
+    "confidence": 2,
+    "links": [
+     {
+      "title": "超掲示板 924877",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=924877",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 924906",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=924906",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 924880",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=924880",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 924879",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=924879",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 924868",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=924868",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   },
+   {
+    "headline": "来季の体制に樹森監督、バウルコーチ案? 「デマ」の声も",
+    "body": "超掲示板に、監督に樹森氏、コーチにバウル氏を据えるのではないかとの話が出ている。これに対し「デマ」だとする返信や、バウル氏は昨年八王子のクラブを退いたはずだと疑う声が続いた。強化部長が森氏に代わったことで、仙台や湘南時代の人脈が生きるのではとの見方もある。クラブからの発表はなく、人事の動きは明らかになっていない。",
+    "origin": "超掲示板の複数の書き込み",
+    "confidence": 2,
+    "links": [
+     {
+      "title": "超掲示板 924977",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=924977",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 924981",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=924981",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 924980",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=924980",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 924984",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=924984",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 925015",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=925015",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   },
+   {
+    "headline": "前澤拓城らの特別指定、扱いは? 掲示板で食い違う声",
+    "body": "超掲示板に、松山北斗と豊田怜央は特別指定になっているとの書き込みがある一方、前澤拓城は特別指定になっておらず来季からの合流で、特別指定になれば2月から出場できるとの書き込みも出ている。直ちに申請を出すべきだとの声もある。クラブからの発表はなく、手続きや出場時期は明らかになっていない。",
+    "origin": "超掲示板の複数の書き込み",
+    "confidence": 2,
+    "links": [
+     {
+      "title": "超掲示板 924861",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=924861",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 924869",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=924869",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 924858",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=924858",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 924867",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=924867",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   },
+   {
+    "headline": "累積欠損は「あと4000万円で解消」? 決算の数字が書き込みに",
+    "body": "5ch甲府スレと超掲示板に、クラブの収支を巡る書き込みが出ている。2025年度は約6,900万円の赤字、2026年2〜6月は約7,500万円の黒字で、選手人件費の削減が要因と説明されたとする内容や、あと4000万円ほどで累積欠損が解消されるとの見方もある。クラブからの発表はなく、数字の裏付けは明らかになっていない。",
+    "origin": "5ch甲府スレ・超掲示板の書き込み",
+    "confidence": 2,
+    "links": [
+     {
+      "title": "5ch 甲府スレ 375",
+      "url": "https://kizuna.5ch.io/test/read.cgi/soccer/1795597783/375",
+      "source": "5ch 甲府スレ"
+     },
+     {
+      "title": "超掲示板 924657",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=924657",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 924938",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=924938",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   },
+   {
+    "headline": "内藤大和は「次の試合が最後」? 単発の書き込みに懐疑も",
+    "body": "超掲示板に、内藤大和の次回の試合が最後になるとの書き込みがあったと触れる投稿が出ている。移籍を断定する書き込みを繰り返していた人物がいなくなったとの指摘や、すでに他クラブから声がかかっている可能性が高いとの見方もあり、評価は割れている。クラブからの発表はなく、移籍の有無などは明らかになっていない。",
+    "origin": "超掲示板の書き込み",
+    "confidence": 1,
+    "links": [
+     {
+      "title": "超掲示板 924900",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=924900",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 924848",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=924848",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 924927",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=924927",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   },
+   {
+    "headline": "補強候補にマラウイ代表の噂? 単発の投稿",
+    "body": "超掲示板に、補強についてはマラウイ代表の噂しか聞こえてこないとの書き込みがある。選手名などの具体的な内容は添えられていない。クラブからの発表はなく、獲得の動きは明らかになっていない。",
+    "origin": "超掲示板の書き込み",
+    "confidence": 1,
+    "links": [
+     {
+      "title": "超掲示板 924748",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=924748",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   }
+  ],
+  "boards": [
+   {
+    "headline": "5ch甲府スレ：降格前提の「次の一手」へ 練習場・スタジアム投資論が主役に",
+    "body": "前の号は7連敗を受けた「降格確信」の重い空気だったが、今回は降格を見据えた投資と経営の議論が目立つ。専用練習場やスタジアムを巡っては、強くなるために投資するのだとの意見、新スタジアムより先に練習場やJITリサイクルインクスタジアムの改修をとの声、J3前提なら不要との声が割れた。緑が丘に拠点を整備する案や、クラブに収支と資金の使い道の公開を求める長文も出た。残留戦線はすでに撤退戦だとの見方が出る一方、次こそ勝たないと危ないとの声や、前澤拓城の活躍を喜ぶ書き込みもある。スポンサー企業や地元紙への批判は引き続き強い。",
+    "board": "5ch 甲府スレ",
+    "links": [
+     {
+      "title": "5ch 甲府スレ 375",
+      "url": "https://kizuna.5ch.io/test/read.cgi/soccer/1795597783/375",
+      "source": "5ch 甲府スレ"
+     },
+     {
+      "title": "5ch 甲府スレ 381",
+      "url": "https://kizuna.5ch.io/test/read.cgi/soccer/1795597783/381",
+      "source": "5ch 甲府スレ"
+     },
+     {
+      "title": "5ch 甲府スレ 377",
+      "url": "https://kizuna.5ch.io/test/read.cgi/soccer/1795597783/377",
+      "source": "5ch 甲府スレ"
+     },
+     {
+      "title": "5ch 甲府スレ 355",
+      "url": "https://kizuna.5ch.io/test/read.cgi/soccer/1795597783/355",
+      "source": "5ch 甲府スレ"
+     },
+     {
+      "title": "5ch 甲府スレ 354",
+      "url": "https://kizuna.5ch.io/test/read.cgi/soccer/1795597783/354",
+      "source": "5ch 甲府スレ"
+     }
+    ],
+    "image": null
+   },
+   {
+    "headline": "超掲示板：内田監督の評価が割れ、補強はFWとCBを求める声 秋田戦へ動員の呼びかけも",
+    "body": "前の号は補強を巡る「遅い」か「赤字覚悟」かの論争が中心だったが、今回は内田監督への評価が新たな争点になった。解任を求める声がある一方、ウィンターブレイクまでの役目を引き受けた以上批判は控えるべきだとの擁護が続く。渋谷体制を振り返る長文も複数出て、百年構想リーグのハイプレスから遅攻へ踏み出しながら、うまくいかなくなった時に別の形へ切り替えられなかったとの見方が目立った。補強は得点力のあるFWと守備の柱になるCBを求める声が多く、失点場面で小出と黒川が言い合ったことを責任感の表れと前向きに見る書き込みもある。株主構成や出資額の質問に詳しい返信が付いたほか、鳥栖戦の観客5,880人を上回るよう秋田戦での後押しを呼びかける投稿も出た。",
+    "board": "超掲示板",
+    "links": [
+     {
+      "title": "超掲示板 924933",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=924933",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 924865",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=924865",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 924965",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=924965",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 924778",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=924778",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 925002",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=925002",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   }
+  ],
+  "reads": [
+   {
+    "headline": "変化は見えても勝点に届かず 鳥栖戦の3点を整理",
+    "body": "ブログ「甲府を考える｜試合とデータ」が、鳥栖戦を振り返る考察を公開した。変化は見えても勝点にはつながらないとの見方を示し、試合で確認した3つのポイントを挙げている。",
+    "links": [
+     {
+      "title": "【甲府考察】変化は見えても、勝点にはつながらない。鳥栖戦で確認した3つのポイント",
+      "url": "https://note.com/kofu_match_lab/n/naefaafe23ba4",
+      "source": "甲府を考える｜試合とデータ"
+     }
+    ],
+    "image": "https://assets.st-note.com/production/uploads/images/345559280/rectangle_large_type_2_5f496be219dd678c9d789ad65b42c3a7.png?width=800"
+   },
+   {
+    "headline": "「精度」の差が突きつけた現実 連敗トンネルの出口はどこに",
+    "body": "「J2向上委員会甲府支部」が、鳥栖戦を甲府目線で振り返っている。連敗トンネルの出口を求めつつ、「精度」の圧倒的な違いで鳥栖に敗れたと見ている。",
+    "links": [
+     {
+      "title": "【J2第21節】連敗トンネルの出口を求めて――「精度」の圧倒的な違いで鳥栖に敗れる【甲府目線】",
+      "url": "https://note.com/j2stats/n/n8f97fcfe78f6",
+      "source": "J2向上委員会甲府支部"
+     }
+    ],
+    "image": "https://assets.st-note.com/production/uploads/images/345340397/rectangle_large_type_2_89120af34159f06579c70e3b25e0dbd0.jpeg?width=800"
+   }
+  ],
+  "editorial": "7連敗に最下位と、ぼやく材料には事欠かない紙面になってしまった。それでも勝利を信じて歌い続けるサポーターの姿に、編集部も背筋が伸びる思いだ。12日の秋田戦こそ、ぼやきではなく勝ち点の話を書かせてほしい。"
+ },
+ "news": [
+  {
+   "source": "フットボールチャンネル",
+   "title": "J2｜順位・日程・結果・個人成績【2026/27】",
+   "url": "https://www.footballchannel.jp/2026/12/06/post1056728/",
+   "published": "2026-12-06T20:20:51+09:00",
+   "image": "https://www.footballchannel.jp/wordpress/assets/2026/07/eb0f989a1f29f09619119714e6d54b33.jpg"
+  },
+  {
+   "source": "サッカーダイジェストWeb",
+   "title": "【画像】勝利を信じて歌い続けたヴァンフォーレ甲府サポーター",
+   "url": "https://www.soccerdigestweb.com/topics_detail9/",
+   "published": "2026-12-06T18:55:01+09:00",
+   "image": "https://www.soccerdigestweb.com/files/topics/200297_ext_01_0.jpg"
+  },
+  {
+   "source": "日テレNEWS NNN",
+   "title": "【J2順位表】首位新潟“今季初4連勝” 仙台2位浮上 富山と大宮の“上位対決”は3－3ドロー 最下位甲府は“7連敗”光見えず＜第21節＞（2026年12月5日掲載）",
+   "url": "https://news.ntv.co.jp/category/sports/80c1dc286ec24f86a53011b1b8708a4d",
+   "published": "2026-12-06T16:38:00+09:00",
+   "image": "https://news.ntv.co.jp/gimage/n24/articles/4adbee88180e4c3d8ab174f3d5a77b6a/bea643e3-df09-4884-a427-bbd718c2d9d0.jpg?w=1200"
+  },
+  {
+   "source": "Excite エキサイト",
+   "title": "3発勝利の仙台が2位浮上、富山と大宮の直接対決は劇的ドロー…今治vs大分は中止に／J2第21節",
+   "url": "http://www.excite.co.jp/news/article/Soccerking_2235195/",
+   "published": "2026-12-06T16:16:00+09:00",
+   "image": null
+  },
+  {
+   "source": "読売新聞",
+   "title": "サッカーＪ２：サガン鳥栖のＦＷ高橋利樹選手がハットトリック、ヴァンフォーレ甲府に３―１で３連勝",
+   "url": "https://www.yomiuri.co.jp/local/kyushu/news/20261206-GYS1T00052/",
+   "published": "2026-12-06T12:16:00+09:00",
+   "image": null
+  },
+  {
+   "source": "佐賀新聞",
+   "title": "サガン鳥栖が甲府に3-1、髙橋利樹がハットトリックで今季初の3連勝 | スポーツ | 佐賀県のニュース",
+   "url": "https://www.saga-s.co.jp/articles/-/1844704",
+   "published": "2026-12-06T10:25:11+09:00",
+   "image": null
+  },
+  {
+   "source": "Yahoo!ニュース",
+   "title": "J2最新暫定順位、最下位甲府が悪夢の7連敗 藤枝が3連敗ストップで17位→15位浮上、14位から17位までは勝ち点わずか2差",
+   "url": "https://news.yahoo.co.jp/articles/5a246b3bfcde096a3fe12342e09abca864cf153f",
+   "published": "2026-12-06T09:10:17+09:00",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00010014-footballc-000-1-view.jpg?exp=10800"
+  },
+  {
+   "source": "懂球帝",
+   "title": "J1リーグ 2011 第19節 試合結果",
+   "url": "https://m.dongqiudi.com/ja/round/1203-19",
+   "published": "2026-12-06T08:34:13+09:00",
+   "image": "https://m.dongqiudi.com/allfootball/icon-192.png"
+  },
+  {
+   "source": "https://mediadogs.jp/",
+   "title": "髙橋利樹、甲府戦でハットトリック サガン鳥栖がリーグ今季初の3連勝で暫定8位、28歳FWの経歴",
+   "url": "https://mediadogs.jp/2026/12/06/takahashi-toshiki-hat-trick-tosu/",
+   "published": "2026-12-06T08:05:00+09:00",
+   "image": "https://mediadogs.jp/wp-content/uploads/2026/12/takahashi-toshiki-hat-trick-tosu-eyecatch.webp"
+  },
+  {
+   "source": "佐賀新聞",
+   "title": "【写真・画像】サガン鳥栖が甲府に3-1、髙橋利樹がハットトリックで今季初の3連勝 | スポーツ | 佐賀県のニュース",
+   "url": "https://www.saga-s.co.jp/articles/gallery/1844704?ph=1",
+   "published": "2026-12-06T08:00:00+09:00",
+   "image": null
+  },
+  {
+   "source": "懂球帝",
+   "title": "Tavaresのスタッツ：シーズン別の得点・アシスト・出場数 | All Football",
+   "url": "https://m.dongqiudi.com/ja/player/50193502",
+   "published": "2026-12-06T07:18:35+09:00",
+   "image": "https://m.dongqiudi.com/allfootball/icon-192.png"
+  }
+ ],
+ "videos": [],
+ "failures": [
+  "k1968k.blog106.fc2.com"
+ ]
+}
