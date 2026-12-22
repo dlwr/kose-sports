@@ -1,0 +1,307 @@
+{
+ "date": "2026-12-23",
+ "collected_at": "2026-12-23T06:01:11.546843+09:00",
+ "club": {
+  "record": "3勝4分15敗",
+  "rank": 20,
+  "league": "明治安田Ｊ２リーグ",
+  "next": null
+ },
+ "digest": {
+  "closed": false,
+  "links_only": false,
+  "top": {
+   "headline": "知事「専スタ実現」表明 選挙前の約束、行方は",
+   "body": "山梨県の長崎幸太郎知事が、サッカー専用スタジアムを実現すると表明した。YBS山梨放送が22日に伝えた。\n過去には前知事の計画を凍結した経緯がある。来年1月に知事選を控える時期の表明で、21日にはFootball Tribeが、新スタジアム計画をめぐって知事への批判が相次いでいると報じていた。\n甲府は明治安田J2リーグで3勝4分15敗の20位。具体的な時期や費用など、計画の詳細は現時点で明らかになっていない。",
+   "links": [
+    {
+     "title": "「サッカー専用スタジアムを実現」知事が表明 過去には前知事の計画を“凍結”も 山梨（YBS山梨放送）",
+     "url": "https://news.yahoo.co.jp/articles/b1ff48a480bbbdea7786f4249d45de9420e722e3",
+     "source": "Yahoo!ニュース"
+    }
+   ],
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-02337413-ybs-000-3-thumb.jpg?exp=10800"
+  },
+  "second": {
+   "headline": "勝負服の先行予約は1月10日23:59まで",
+   "body": "ヴァンフォーレ甲府は、「２０２６／２７期間限定オーセンティックユニフォーム」を2027年1月中旬頃から販売する予定だと発表した。あわせて先行予約販売の対象者を示した。\n対象はヴァンクラブ会員とシーズンシート（法人・個人）会員で、2027年1月10日（日）23:59までに新規または継続の申し込みと入金を済ませた人。デザインや販売方法、販売スケジュールなどの詳細は、決定次第あらためて知らせるとしている。",
+   "links": [
+    {
+     "title": "２０２６／２７期間限定オーセンティックユニフォーム 先行予約販売対象者についてのお知らせ",
+     "url": "https://www.ventforet.jp/news/other/525789",
+     "source": "クラブ公式"
+    }
+   ],
+   "image": null
+  },
+  "briefs": [
+   {
+    "headline": "クラブ事務所、VentSTORE、VentCAFEが年末年始休業",
+    "body": "クラブは22日、クラブ事務所、VentSTORE、VentCAFEの年末年始の休業期間についてお知らせを出した。",
+    "links": [
+     {
+      "title": "クラブ事務所、VentSTORE、VentCAFEの年末年始休業期間のお知らせ",
+      "url": "https://www.ventforet.jp/news/other/525790",
+      "source": "クラブ公式"
+     }
+    ],
+    "image": null
+   }
+  ],
+  "rumors": [
+   {
+    "headline": "クアコウ、SNSのつながりで加入観測 「熊倉兄」も確定くさいとの声",
+    "body": "超掲示板に、クラブ公式がヤン・クアコウのインスタグラムをフォローしているとの書き込みがある。クアコウ側が甲府のアカウントをフォローしているので加入の可能性が高いとの投稿や、熊倉兄とともに確定くさいとの投稿もある。Football Tribeが21日に、クアコウに甲府移籍の可能性が浮上したと報じていた。クラブからの発表はなく、獲得の動きは明らかになっていない。",
+    "origin": "超掲示板の書き込み（先にFootball Tribeが移籍の可能性を報道）",
+    "confidence": 3,
+    "links": [
+     {
+      "title": "超掲示板 929842",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=929842",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 929850",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=929850",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 929849",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=929849",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   },
+   {
+    "headline": "バイーサ・ニアンベレ「もう仲間」？ 加入ムードの書き込み",
+    "body": "超掲示板に、バイーサはもう確定だなという書き込みや、すでに甲府に加入しているかのような投稿をしているとの書き込みがある。いずれも根拠は示されていない。クラブからの発表はなく、獲得の動きは明らかになっていない。",
+    "origin": "超掲示板の複数の書き込み",
+    "confidence": 2,
+    "links": [
+     {
+      "title": "超掲示板 929851",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=929851",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 929846",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=929846",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 929839",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=929839",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   },
+   {
+    "headline": "内藤大和に移籍の話 行き先は川崎か、J1残留争いのクラブか",
+    "body": "超掲示板に、内藤大和の移籍の話が出たとの書き込みが相次いでいる。川崎行きと受け止める投稿がある一方、行き先はJ1で残留争いをしているクラブで川崎ではないとの投稿もある。代わりの選手を早く獲ってほしいとの声も出ている。クラブからの発表はなく、移籍先は明らかになっていない。",
+    "origin": "超掲示板の複数の書き込み",
+    "confidence": 2,
+    "links": [
+     {
+      "title": "超掲示板 929858",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=929858",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 929879",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=929879",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 929802",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=929802",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 929868",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=929868",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 929861",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=929861",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   },
+   {
+    "headline": "金沢のパトリック、甲府に？ 単発の書き込み",
+    "body": "超掲示板に、金沢が中島大嘉を獲得したことを受けて、パトリックが甲府に来るかもしれないとの書き込みが1件ある。根拠は示されていない。クラブからの発表はなく、獲得の動きは明らかになっていない。",
+    "origin": "超掲示板の単発の書き込み",
+    "confidence": 1,
+    "links": [
+     {
+      "title": "超掲示板 929889",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=929889",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   },
+   {
+    "headline": "クリスマスに発表？ 「お待ち下さい」の書き込み",
+    "body": "超掲示板に、クリスマスに発表があるので待ってほしいとの書き込みが1件ある。発表の内容は示されておらず、クラブからの発表もない。",
+    "origin": "超掲示板の単発の書き込み",
+    "confidence": 1,
+    "links": [
+     {
+      "title": "超掲示板 929853",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=929853",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   }
+  ],
+  "boards": [
+   {
+    "headline": "5ch甲府スレ：長文の応酬から知事の専スタ表明へ 不信と苛立ちが再燃",
+    "body": "前の号は長文投稿の是非と補強の話題が中心だったが、今回は知事のサッカー専用スタジアム表明をめぐる議論が軸になった。選挙公約の目玉として発表したことを信じるのかと問う投稿や、今さら言い出すことへの怒りが目立つ。現職の1期目の7年前から何をしてきたのか、経過の説明を求める声もある。\n建設地や進め方では、緑が丘に建てるのは難しいのかという問いや、陸上競技場の改修は国スポで使った後になるのではないかとの見方が出た。一方で、甲府の事情に関係なく、将来を見据えて建ててもよいのではないかという意見もある。\nほかには、限定ユニフォームの発売を皮肉る書き込みや、守備が問題だと思っていたがクラブの見解は違ったのかという書き込み、J1時代の恩恵を経営基盤の強化に生かせなかったとするクラブ批判もあった。補強の話題は前号より後退した。不信と苛立ちの空気だ。",
+    "board": "5ch 甲府スレ",
+    "links": [
+     {
+      "title": "5ch 甲府スレ 876",
+      "url": "https://kizuna.5ch.io/test/read.cgi/soccer/1795597783/876",
+      "source": "5ch 甲府スレ"
+     },
+     {
+      "title": "5ch 甲府スレ 882",
+      "url": "https://kizuna.5ch.io/test/read.cgi/soccer/1795597783/882",
+      "source": "5ch 甲府スレ"
+     },
+     {
+      "title": "5ch 甲府スレ 879",
+      "url": "https://kizuna.5ch.io/test/read.cgi/soccer/1795597783/879",
+      "source": "5ch 甲府スレ"
+     },
+     {
+      "title": "5ch 甲府スレ 884",
+      "url": "https://kizuna.5ch.io/test/read.cgi/soccer/1795597783/884",
+      "source": "5ch 甲府スレ"
+     },
+     {
+      "title": "5ch 甲府スレ 875",
+      "url": "https://kizuna.5ch.io/test/read.cgi/soccer/1795597783/875",
+      "source": "5ch 甲府スレ"
+     }
+    ],
+    "image": null
+   },
+   {
+    "headline": "超掲示板：知事の専スタ表明が選挙談議に 一方で補強と限定ユニに期待",
+    "body": "前の号は知事の対談動画への不信と補強談議が中心だったが、今回は知事の専用スタジアム表明そのものと、1月の知事選をめぐるやり取りが話題の中心になった。サポーターの票は長崎知事に流れるのかと問う投稿や、選挙前の発言だとして過去の凍結の経緯を挙げる批判が多い。小瀬を陸上トラックなしに改修した場合の客席の扱い、2032年の国スポとの兼ね合い、Jリーグのスタジアム基準との照合など、実現性を細かく検討する投稿が続いた。意見の違う相手を工作員と呼ぶ応酬も目立ち、政治の話はこちらに持ち込むなという声もある。\nチームの話題では、クアコウやバイーサの加入観測、内藤大和の移籍の話に反応が集まった。内田監督就任後の4試合の得点や失点の増減を数字で語る書き込みもある。限定ユニフォームには、デザインへの関心や、残留を決める1着を望む声がある一方、時期を皮肉る声もあった。まずは残留という決意と、磐田戦への警戒も並ぶ。苛立ちの中に期待が混じる空気だ。",
+    "board": "超掲示板",
+    "links": [
+     {
+      "title": "超掲示板 929894",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=929894",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 929891",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=929891",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 929890",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=929890",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 929887",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=929887",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 929824",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=929824",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   }
+  ],
+  "reads": [
+   {
+    "headline": "全22試合の数字で見る、冬の甲府の現在地",
+    "body": "ブログ「サカゆる｜ゆるサポのサッカー日和」が、J2第22節終了時点の数字をもとに、20位・勝点13の甲府の今季ここまでを整理している。全22試合の結果や得点王をまとめ、順位と試合結果はJリーグ公式サイト、得点・アシストは公式の選手スタッツを出典としている。",
+    "links": [
+     {
+      "title": "【ヴァンフォーレ甲府】2026/27シーズンここまで｜J2 20位・勝点13、得点王と全22試合の結果（12月13日時点）",
+      "url": "https://note.com/sakayuru/n/n2c4a5a4c7160",
+      "source": "サカゆる｜ゆるサポのサッカー日和⚽️"
+     }
+    ],
+    "image": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/8330eb82df8200620f61717b84646d2480070028.png"
+   }
+  ],
+  "editorial": "知事のスタジアム表明に、掲示板は賛否どころか不信まで総動員で、編集部も熱が移りそうだった。ただ、ユニフォームの先行予約は1月10日23:59で待ってくれない。スタジアムの青写真より先に、まずは先行予約の申込書と補強の続報を握りしめて年を越したい。"
+ },
+ "news": [
+  {
+   "source": "クラブ公式",
+   "title": "クラブ事務所、VentSTORE、VentCAFEの年末年始休業期間のお知らせ",
+   "url": "https://www.ventforet.jp/news/other/525790",
+   "published": "2026-12-22T23:59:00+09:00",
+   "image": null
+  },
+  {
+   "source": "クラブ公式",
+   "title": "２０２６／２７期間限定オーセンティックユニフォーム 先行予約販売対象者についてのお知らせ",
+   "url": "https://www.ventforet.jp/news/other/525789",
+   "published": "2026-12-22T23:59:00+09:00",
+   "image": null
+  },
+  {
+   "source": "甲府経済新聞",
+   "title": "谷川萌々子、Ｗ杯「楽しみ」 サッカー",
+   "url": "https://kofu.keizai.biz/gpnews/1780123/",
+   "published": "2026-12-22T20:51:01+09:00",
+   "image": "https://images.keizai.biz/img/gp/m0094767333.jpg"
+  },
+  {
+   "source": "甲府経済新聞",
+   "title": "太田は１億２０００万円 プロ野球",
+   "url": "https://kofu.keizai.biz/gpnews/1780122/",
+   "published": "2026-12-22T20:37:22+09:00",
+   "image": "https://images.keizai.biz/img/gp/m0094767147.jpg"
+  },
+  {
+   "source": "甲府経済新聞",
+   "title": "安全保障協力を強化 日パラオ首脳会談",
+   "url": "https://kofu.keizai.biz/gpnews/1780120/",
+   "published": "2026-12-22T20:37:22+09:00",
+   "image": "https://images.keizai.biz/img/gp/m0094767013.jpg"
+  },
+  {
+   "source": "Yahoo!ニュース",
+   "title": "「サッカー専用スタジアムを実現」知事が表明 過去には前知事の計画を“凍結”も 山梨（YBS山梨放送）",
+   "url": "https://news.yahoo.co.jp/articles/b1ff48a480bbbdea7786f4249d45de9420e722e3",
+   "published": "2026-12-22T18:58:00+09:00",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-02337413-ybs-000-3-thumb.jpg?exp=10800"
+  },
+  {
+   "source": "甲府経済新聞",
+   "title": "鈴木彩艶、フル出場で貢献 サッカー",
+   "url": "https://kofu.keizai.biz/gpnews/1780097/",
+   "published": "2026-12-22T09:50:51+09:00",
+   "image": "https://images.keizai.biz/img/gp/m0094762872.jpg"
+  },
+  {
+   "source": "ｄメニューニュース",
+   "title": "泥沼4連敗＆8戦未勝利…J2最下位甲府の渋谷洋樹監督がサポーターに謝罪「謝るしかない」　進退問われ「私が判断することではない」",
+   "url": "https://topics.smt.docomo.ne.jp/article/footballchannel/sports/footballchannel-1058677?page=1",
+   "published": "2026-12-22T05:32:09+09:00",
+   "image": "https://img.topics.smt.news.goo.ne.jp/picture/footballchannel/m_footballchannel-1058677.jpg"
+  }
+ ],
+ "videos": [],
+ "failures": []
+}
