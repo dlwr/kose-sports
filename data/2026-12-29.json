@@ -1,0 +1,539 @@
+{
+ "date": "2026-12-29",
+ "collected_at": "2026-12-29T06:01:20.778989+09:00",
+ "club": {
+  "record": "3勝4分15敗",
+  "rank": 20,
+  "league": "明治安田Ｊ２リーグ",
+  "next": null
+ },
+ "digest": {
+  "closed": false,
+  "links_only": false,
+  "top": {
+   "headline": "熊倉ツインズ結成！ 兄・弘貴が完全加入、最下位に“W熊”",
+   "body": "ヴァンフォーレ甲府は28日、横浜FCからMF熊倉弘貴の完全移籍加入を発表した。期限付きではなく完全移籍での獲得となる。横浜FCも同日、移籍を発表した。\n\n熊倉弘貴は、すでに甲府に在籍するMF熊倉弘達の双子の兄。兄弟はプロの舞台でも同じチームでプレーすることになる。新潟県五泉市の出身で、新潟日報も地元出身選手のJ2甲府入りとして伝えた。\n\n熊倉は加入にあたり「最後に笑ってシーズンを終えられるよう頑張ります」とコメントした。甲府は明治安田J2リーグで3勝4分15敗の20位。年明けの反転攻勢へ、新たな戦力が加わった。",
+   "links": [
+    {
+     "title": "横浜FC 熊倉 弘貴 選手 完全移籍加入のお知らせ",
+     "url": "https://www.ventforet.jp/news/team/525794",
+     "source": "クラブ公式"
+    },
+    {
+     "title": "熊倉弘貴選手 ヴァンフォーレ甲府へ完全移籍のお知らせ",
+     "url": "https://yokohamafc.com/2026/12/28/koki_kumakura/",
+     "source": "横浜FC"
+    },
+    {
+     "title": "【移籍情報】甲府、横浜FCからMF熊倉弘貴を完全移籍で獲得「最後に笑ってシーズンを終えられるよう頑張ります」｜Jリーグ",
+     "url": "https://news.yahoo.co.jp/articles/445363ff8ff9e8ef9e8fc28e783a0ca7e6c56403",
+     "source": "Yahoo!ニュース"
+    },
+    {
+     "title": "熊倉ツインズがプロでも同じチームに!! 横浜FC熊倉弘貴が甲府へ完全移籍「最後に笑ってシーズンを終えられるよう」",
+     "url": "https://web.gekisaka.jp/news/jleague/detail/?465976-465976-fl",
+     "source": "ゲキサカ"
+    },
+    {
+     "title": "［Ｊリーグ］ＭＦ熊倉弘貴（五泉市出身）がＪ２甲府へ完全移籍、双子の弟・弘達も在籍",
+     "url": "https://www.niigata-nippo.co.jp/articles/-/969681",
+     "source": "新潟日報"
+    }
+   ],
+   "image": "https://cdn.www.ventforet.jp/uploads/a5fc83cb959eb2d4736ba38af9f5d9a231414174/original.jpg"
+  },
+  "second": {
+   "headline": "甲府U-12、史上初の4強も決勝ならず",
+   "body": "JFA 第50回全日本U-12サッカー選手権大会の準決勝が28日に行われ、ヴァンフォーレ甲府U-12はRB大宮アルディージャと対戦した。延長戦の末に0-2で敗れ、決勝進出はならなかった。\n\n甲府は同日の準々決勝で群馬代表に2-0で勝ち、クラブ史上初の4強入りを決めていた。決勝は大宮と川崎フロンターレの顔合わせとなった。準決勝は2試合とも延長戦にもつれ込む激戦だった。",
+   "links": [
+    {
+     "title": "山梨：U-12サッカー ＶＦ甲府決勝ならず 延長埼玉に０―２ ：地域ニュース",
+     "url": "https://www.yomiuri.co.jp/local/yamanashi/news/20261228-GYTNT00165/",
+     "source": "読売新聞"
+    },
+    {
+     "title": "全日本Ｕ１２サッカー準決勝 ＶＦ甲府の結果",
+     "url": "https://www.sannichi.co.jp/article/2026/12/28/80742389?g=co_l_main",
+     "source": "山梨日日新聞"
+    },
+    {
+     "title": "全日本Ｕ１２サッカー ＶＦ甲府が初の４強入り",
+     "url": "https://www.sannichi.co.jp/article/2026/12/28/80742342",
+     "source": "山梨日日新聞"
+    },
+    {
+     "title": "全日本Ｕ１２サッカー ＶＦ甲府、準々決勝と準決勝の結果〈まとめ〉",
+     "url": "https://www.sannichi.co.jp/article/2026/12/28/80742425?g=ca_l_sports",
+     "source": "山梨日日新聞"
+    },
+    {
+     "title": "【全日本U-12サッカー】決勝カードが決定！ RB大宮アルディージャと川崎フロンターレが頂上決戦 準決勝は2試合とも延長戦の激闘",
+     "url": "https://article.auone.jp/acb8d55f-66ea-4207-87f3-8f48c961209d",
+     "source": "au Webポータル"
+    }
+   ],
+   "image": "https://portal.auone.jp/media/thumbnails/2026/12/28/https___news_jp_i_1510195414306259498_w1280.webp"
+  },
+  "briefs": [],
+  "rumors": [
+   {
+    "headline": "孫か土屋が甲府へ復帰？ 超掲示板に名前",
+    "body": "超掲示板に、孫か土屋が甲府に来るのではとの書き込みが複数ある。ネット上の噂として二人の名前を挙げるものがあり、孫の復帰なら歓迎との声も出ている。一方で、土屋は今季今治に加入したばかりでないとの見方や、降格争いのクラブが甲府に貸すとは思えないとの見方もある。いずれも根拠は示されていない。クラブからの発表はなく、獲得の動きは明らかになっていない。",
+    "origin": "超掲示板",
+    "confidence": 2,
+    "links": [
+     {
+      "title": "超掲示板 931288",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931288",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931333",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931333",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931297",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931297",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931116",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931116",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931151",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931151",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   },
+   {
+    "headline": "トップチームに新コーチ？ 発表予告めいた書き込み",
+    "body": "超掲示板に、トップチームのコーチはまだ来るとの書き込みがあり、新コーチの名前探しが続いている。元選手らの名前を挙げる声や、これまでの加入発表の間隔から最短で30日ではないかとの予想もある。いずれも根拠は示されていない。クラブからの発表はなく、コーチ人事の動きは明らかになっていない。",
+    "origin": "超掲示板",
+    "confidence": 2,
+    "links": [
+     {
+      "title": "超掲示板 931359",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931359",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931385",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931385",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931371",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931371",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931393",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931393",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931378",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931378",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   },
+   {
+    "headline": "選手39人、整理はレンタルで？ 米陀、ミケーレらの名",
+    "body": "超掲示板に、選手数が多すぎるとして、米陀、ミケーレ、村上、保坂らがレンタルで出るのではとの書き込みがある。和田や岩魚はベンチ入りも難しくレンタル候補との見方がある一方、野澤はCBの層が薄いため残すべきとの声もある。試合に絡めていない選手は他クラブで出番を探すべきだとの意見も出ている。いずれも根拠は示されていない。クラブからの発表はなく、選手の去就は明らかになっていない。",
+    "origin": "超掲示板",
+    "confidence": 2,
+    "links": [
+     {
+      "title": "超掲示板 931174",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931174",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931173",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931173",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931160",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931160",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931157",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931157",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931296",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931296",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   },
+   {
+    "headline": "タンキ獲得説、出どころに疑問の声",
+    "body": "超掲示板に、今治を満了になったウェズレイタンキの獲得説を巡る書き込みが続いている。噂の引用元は今治の掲示板だったとして、来ないのではとの見方がある。一方で、噂のアカウントが有料noteの内容を元にしているとの指摘や、タンキで間違いないとの書き込みもあり、受け止めは割れている。いずれも根拠は示されていない。クラブからの発表はなく、獲得の動きは明らかになっていない。",
+    "origin": "超掲示板",
+    "confidence": 2,
+    "links": [
+     {
+      "title": "超掲示板 931088",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931088",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931104",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931104",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931083",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931083",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931317",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931317",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931110",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931110",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   },
+   {
+    "headline": "社長は「CBも補強」と発言？ その後を問う声",
+    "body": "超掲示板に、YBSが長田社長にインタビューした際、「CBも補強する」と話していたがどうなったのかとの書き込みが1件ある。CBの補強を求める書き込みは他にも相次いでいる。発言の内容を裏付ける材料は示されていない。クラブからの発表はなく、CB補強の動きは明らかになっていない。",
+    "origin": "超掲示板",
+    "confidence": 1,
+    "links": [
+     {
+      "title": "超掲示板 931376",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931376",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931315",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931315",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931094",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931094",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   },
+   {
+    "headline": "強化の森氏が大学の試合を視察？ GKとSBに関心か",
+    "body": "超掲示板に、中大対駒沢の試合に森氏が来ていたとの書き込みが1件ある。中大のGKを狙っているのかと尋ねると「うん」と答えたといい、柏に内定しているサイドバックの選手も追っていたとの内容だ。武者修行のレンタルを狙っているのではとの見方も添えられている。本人やクラブの確認は示されていない。クラブからの発表はなく、獲得の動きは明らかになっていない。",
+    "origin": "超掲示板",
+    "confidence": 1,
+    "links": [
+     {
+      "title": "超掲示板 931096",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931096",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   }
+  ],
+  "boards": [
+   {
+    "headline": "5ch甲府スレ：熊倉兄の公式発表に「双子」談議、呼び分けも話題",
+    "body": "前の号は専用スタジアム談議が膨らみ、夜に熊倉兄の報道で沸いたが、今回は公式発表を受けて双子の話題一色になった。「くまくらくん」のAAが出たほか、兄弟の呼び分けや、右と左に熊倉が並んだ時の実況を想像する書き込みが続く。双子が同じチームに在籍した過去の例として、森崎兄弟や佐藤兄弟、西谷兄弟の名前も挙がった。\n一方で、移籍金をかけるほどの選手なのかと疑う声や、同カテゴリーでは実質戦力外だったことを悲しむ声もある。CBの補強はまだかとの催促や、専用スタジアムより先にストライカーを取るべきだとの意見も出た。山梨学院の選手権中継など番組情報の紹介もある。歓迎ムードの中に、CB補強への注文が混じる空気だ。",
+    "board": "5ch 甲府スレ",
+    "links": [
+     {
+      "title": "5ch 甲府スレ 44",
+      "url": "https://kizuna.5ch.io/test/read.cgi/soccer/1798310171/44",
+      "source": "5ch 甲府スレ"
+     },
+     {
+      "title": "5ch 甲府スレ 58",
+      "url": "https://kizuna.5ch.io/test/read.cgi/soccer/1798310171/58",
+      "source": "5ch 甲府スレ"
+     },
+     {
+      "title": "5ch 甲府スレ 51",
+      "url": "https://kizuna.5ch.io/test/read.cgi/soccer/1798310171/51",
+      "source": "5ch 甲府スレ"
+     },
+     {
+      "title": "5ch 甲府スレ 45",
+      "url": "https://kizuna.5ch.io/test/read.cgi/soccer/1798310171/45",
+      "source": "5ch 甲府スレ"
+     },
+     {
+      "title": "5ch 甲府スレ 52",
+      "url": "https://kizuna.5ch.io/test/read.cgi/soccer/1798310171/52",
+      "source": "5ch 甲府スレ"
+     }
+    ],
+    "image": null
+   },
+   {
+    "headline": "超掲示板：熊倉兄は「まさかの完全」 歓迎の一方で優先順位に不安も",
+    "body": "前の号は藤井サリュー内定の歓迎から熊倉兄報道へ移ったが、今回は「レンタルだと思ったら完全」との驚きが中心になった。移籍金が発生する点や、本人も残留へ身が入るだろうとの評価が目立ち、強化部の覚悟を称える声もある。起用法はボランチ、左CB、WB、シャドーなどと予想が割れ、チャントの話や双子ならではの作戦を想像する書き込みも続いた。\n一方で、熊倉兄をCB扱いするなとして、本職のCB補強を急ぐよう求める声は根強い。完全移籍で資金を使ったためブラジル人FWやDFはレンタルになるのではとの見方や、選手が39人に膨らんだことへの不満もある。話題はタンキ、孫、土屋の名前や新コーチの予想にも広がった。U-12の敗退後は「歴史を作った」と健闘をたたえる声が並んだ。歓迎と、補強の優先順位への不安が入り交じる空気だ。",
+    "board": "超掲示板",
+    "links": [
+     {
+      "title": "超掲示板 931243",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931243",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931247",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931247",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931381",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931381",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931157",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931157",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931289",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931289",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   }
+  ],
+  "reads": [],
+  "editorial": "熊倉が二人になり、編集部は見出しのたびに兄か弟かを確認する日々が始まりそうだ。掲示板ではCBはまだかの声が止まらず、年内最後の宿題は重い。U-12の子どもたちは史上初の4強で堂々と胸を張った。大人も見習って、年明けを迎えたい。"
+ },
+ "news": [
+  {
+   "source": "読売新聞",
+   "title": "山梨：U-12サッカー ＶＦ甲府決勝ならず 延長埼玉に０―２ ：地域ニュース",
+   "url": "https://www.yomiuri.co.jp/local/yamanashi/news/20261228-GYTNT00165/",
+   "published": "2026-12-29T05:00:00+09:00",
+   "image": null
+  },
+  {
+   "source": "www.jslink.jp",
+   "title": "熊倉 弘貴 | 移籍情報 2026-2027",
+   "url": "https://www.jslink.jp/transfer/2027/?c=kofu&p=103627",
+   "published": "2026-12-29T01:01:13+09:00",
+   "image": "https://www.jslink.jp/transfer/2027/img/og.png"
+  },
+  {
+   "source": "クラブ公式",
+   "title": "横浜FC 熊倉 弘貴 選手 完全移籍加入のお知らせ",
+   "url": "https://www.ventforet.jp/news/team/525794",
+   "published": "2026-12-28T23:59:00+09:00",
+   "image": "https://cdn.www.ventforet.jp/uploads/a5fc83cb959eb2d4736ba38af9f5d9a231414174/original.jpg"
+  },
+  {
+   "source": "山梨日日新聞",
+   "title": "全日本Ｕ１２サッカー ＶＦ甲府、準々決勝と準決勝の結果〈まとめ〉",
+   "url": "https://www.sannichi.co.jp/article/2026/12/28/80742425?g=ca_l_sports",
+   "published": "2026-12-28T18:07:58+09:00",
+   "image": null
+  },
+  {
+   "source": "au Webポータル",
+   "title": "【全日本U-12サッカー】決勝カードが決定！ RB大宮アルディージャと川崎フロンターレが頂上決戦 準決勝は2試合とも延長戦の激闘",
+   "url": "https://article.auone.jp/acb8d55f-66ea-4207-87f3-8f48c961209d",
+   "published": "2026-12-28T17:17:24+09:00",
+   "image": "https://portal.auone.jp/media/thumbnails/2026/12/28/https___news_jp_i_1510195414306259498_w1280.webp"
+  },
+  {
+   "source": "フットボールチャンネル",
+   "title": "全日本U-12サッカー選手権の決勝カードが決定！ ともにJクラブアカデミー同士の死闘を制して頂上決戦へ",
+   "url": "https://www.footballchannel.jp/2026/12/28/post1064803/2/",
+   "published": "2026-12-28T17:10:23+09:00",
+   "image": "https://www.footballchannel.jp/wordpress/assets/2026/12/20261211-JFA-Flag-of-getty.jpg"
+  },
+  {
+   "source": "山梨日日新聞",
+   "title": "全日本Ｕ１２サッカー準決勝 ＶＦ甲府の結果",
+   "url": "https://www.sannichi.co.jp/article/2026/12/28/80742389?g=co_l_main",
+   "published": "2026-12-28T15:33:58+09:00",
+   "image": null
+  },
+  {
+   "source": "au Webポータル",
+   "title": "【サッカー】ヴァンフォーレ甲府 決勝進出ならず 延長戦で大宮に敗れる 全日本U-12選手権 山梨",
+   "url": "https://article.auone.jp/948849af-e80a-4b74-9a9c-442f9a0e092f",
+   "published": "2026-12-28T15:19:23+09:00",
+   "image": "https://portal.auone.jp/media/thumbnails/2026/12/28/https___news_jp_i_1510165713432953046_w1280.webp"
+  },
+  {
+   "source": "Excite エキサイト",
+   "title": "【サッカー】ヴァンフォーレ甲府 決勝進出ならず 延長戦で大宮に敗れる 全日本U-12選手権 山梨",
+   "url": "https://www.excite.co.jp/news/article/ybs_1510165713432953046/image/1/",
+   "published": "2026-12-28T15:19:00+09:00",
+   "image": "https://s.eximg.jp/exnews/feed/ybs/f9/ybs_1510165713432953046/ybs_1510165713432953046_1.png"
+  },
+  {
+   "source": "日テレNEWS NNN",
+   "title": "【サッカー】ヴァンフォーレ甲府 決勝進出ならず 延長戦で大宮に敗れる 全日本U-12選手権 山梨",
+   "url": "https://news.ntv.co.jp/n/ybs/category/sports/ysd77c7331942b45b5a50409d270605b49",
+   "published": "2026-12-28T15:17:02+09:00",
+   "image": "https://image.gallery.play.jp/ybs-news/articles/f856b268503946889a521a3b5c4c729f/a1770cc9-3d17-4e8f-8819-dfae674fef8b.png?w=1200"
+  },
+  {
+   "source": "Yahoo!ニュース",
+   "title": "【サッカー】ヴァンフォーレ甲府 決勝進出ならず 延長戦で大宮に敗れる 全日本U-12選手権 山梨 (YBS山梨放送)",
+   "url": "https://news.yahoo.co.jp/articles/5782c280273c47577be7b690f67074126746b738/images/000",
+   "published": "2026-12-28T15:17:02+09:00",
+   "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ43yNtof51PH-49k00oQ7QrhUSBsyIjNSgKcHVZoMa2TTZRkNYYo3Ian8NlfCHokBXHdezo9UAtjmNw9qUpQJ7OpsofyQ2ZUJdW2WkUSfrMGb"
+  },
+  {
+   "source": "Howl.link",
+   "title": "【LIVE】ヴァンフォーレ甲府 vs.ＲＢ大宮アルディージャ【85】準決勝｜JFA 第50回全日本U-12サッカー選手権大会",
+   "url": "https://t.co/Jqa7rTJZCI",
+   "published": "2026-12-28T15:16:28+09:00",
+   "image": null
+  },
+  {
+   "source": "Excite エキサイト",
+   "title": "4位→20位に移籍「びっくりサプライズ！」 “双子”で共演へ「改めて見ると本当にそっくり」",
+   "url": "http://www.excite.co.jp/news/article/football_zone_1510148599391518863/",
+   "published": "2026-12-28T14:11:00+09:00",
+   "image": "https://s.eximg.jp/exnews/feed/football_zone/dc/football_zone_1510148599391518863/football_zone_1510148599391518863_1.jpg"
+  },
+  {
+   "source": "Yahoo!ニュース",
+   "title": "4位→20位に移籍「びっくりサプライズ！」 “双子”で共演へ「改めて見ると本当にそっくり」（FOOTBALL ZONE）",
+   "url": "https://news.yahoo.co.jp/articles/af8eaa9d031658dbdfb1007516b8717d6e10e8ae",
+   "published": "2026-12-28T14:10:00+09:00",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-00692793-soccermzw-000-2-view.jpg?exp=10800"
+  },
+  {
+   "source": "ジュニアサッカーを応援しよう！",
+   "title": "ヴァンフォーレ甲府、大宮アルディージャ、サンフレッチェ広島、川崎フロンターレが準決勝進出決定！【JFA 第50回全日本U-12サッカー選手権大会】",
+   "url": "https://jr-soccer.jp/2026/12/28/post130086/",
+   "published": "2026-12-28T12:58:30+09:00",
+   "image": null
+  },
+  {
+   "source": "甲府経済新聞",
+   "title": "鎌田大地がアシスト サッカー",
+   "url": "https://kofu.keizai.biz/gpnews/1780262/",
+   "published": "2026-12-28T12:47:10+09:00",
+   "image": "https://images.keizai.biz/img/gp/m0094807400.jpg"
+  },
+  {
+   "source": "Yahoo!ニュース",
+   "title": "【移籍情報】甲府、横浜FCからMF熊倉弘貴を完全移籍で獲得「最後に笑ってシーズンを終えられるよう頑張ります」｜Jリーグ",
+   "url": "https://news.yahoo.co.jp/articles/445363ff8ff9e8ef9e8fc28e783a0ca7e6c56403",
+   "published": "2026-12-28T12:32:30+09:00",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-00010004-dazn-000-1-view.jpg?exp=10800"
+  },
+  {
+   "source": "https://mediadogs.jp/",
+   "title": "熊倉弘貴、ヴァンフォーレ甲府へ完全移籍 横浜FCから加入で双子の弟・熊倉弘達と再び同じチームに",
+   "url": "https://mediadogs.jp/2026/12/28/kumakura-koki-ventforet-kofu/",
+   "published": "2026-12-28T12:23:09+09:00",
+   "image": null
+  },
+  {
+   "source": "新潟日報",
+   "title": "［Ｊリーグ］ＭＦ熊倉弘貴（五泉市出身）がＪ２甲府へ完全移籍、双子の弟・弘達も在籍",
+   "url": "https://www.niigata-nippo.co.jp/articles/-/969681",
+   "published": "2026-12-28T12:05:00+09:00",
+   "image": "https://niigata-nippo.ismcdn.jp/mwimgs/e/0/1200m/img_e007b60d67189189a8709c8fdb7f8a8330602.jpg?rd=202612252032"
+  },
+  {
+   "source": "フットボールチャンネル",
+   "title": "J2｜順位・日程・結果・個人成績【2026/27】",
+   "url": "https://www.footballchannel.jp/2026/12/28/post1056728/",
+   "published": "2026-12-28T11:49:00+09:00",
+   "image": "https://www.footballchannel.jp/wordpress/assets/2026/07/eb0f989a1f29f09619119714e6d54b33.jpg"
+  },
+  {
+   "source": "千葉テレビ放送株式会社",
+   "title": "甲府、横浜FCからMF熊倉弘貴の完全移籍加入を発表…双子の弟のMF熊倉弘達と共闘へ",
+   "url": "https://www.chiba-tv.com/plus/detail/2026122365275",
+   "published": "2026-12-28T11:41:23+09:00",
+   "image": "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1510110844251472945/origin_1.jpg"
+  },
+  {
+   "source": "サッカーキング",
+   "title": "甲府、横浜FCからMF熊倉弘貴の完全移籍加入を発表…双子の弟のMF熊倉弘達と共闘へ",
+   "url": "https://www.soccer-king.jp/news/japan/jl/20261228/2243599.html",
+   "published": "2026-12-28T11:29:48+09:00",
+   "image": "https://www.soccer-king.jp/wp-content/uploads/2026/12/261228_KokiKumakura.jpg"
+  },
+  {
+   "source": "ライブドアニュース",
+   "title": "甲府、横浜FCからMF熊倉弘貴の完全移籍加入を発表…双子の弟のMF熊倉弘達と共闘へ",
+   "url": "https://news.livedoor.com/article/detail/33172442/",
+   "published": "2026-12-28T11:29:48+09:00",
+   "image": "https://image.news.livedoor.com/newsimage/stf/f/0/f0160_854_40304df5_cb0b09d6.jpg"
+  },
+  {
+   "source": "ゲキサカ",
+   "title": "熊倉ツインズがプロでも同じチームに!! 横浜FC熊倉弘貴が甲府へ完全移籍「最後に笑ってシーズンを終えられるよう」",
+   "url": "https://web.gekisaka.jp/news/jleague/detail/?465976-465976-fl",
+   "published": "2026-12-28T11:17:00+09:00",
+   "image": "https://f.image.geki.jp/data/image/news/2560/466000/465976/news_465976_1.jpeg?time=20261228112023"
+  },
+  {
+   "source": "横浜FC",
+   "title": "熊倉弘貴選手 ヴァンフォーレ甲府へ完全移籍のお知らせ",
+   "url": "https://yokohamafc.com/2026/12/28/koki_kumakura/",
+   "published": "2026-12-28T11:09:47+09:00",
+   "image": "https://images.microcms-assets.io/assets/09da374df0924b758535d72115f45236/51ab67daeab84142a3db9ddf457784b6/28_Koki%20KUMAKURA.jpg"
+  },
+  {
+   "source": "au Webポータル",
+   "title": "【サッカー】史上初4強！ヴァンフォーレ甲府 群馬代表に快勝 全日本U-12選手権 準決勝で大宮に挑む 山梨",
+   "url": "https://article.auone.jp/441be0b9-cdf9-4747-a4ce-c8ad92c62240",
+   "published": "2026-12-28T10:44:10+09:00",
+   "image": "https://portal.auone.jp/media/thumbnails/2026/12/28/https___news_jp_i_1510096453069996910_w1280.webp"
+  },
+  {
+   "source": "日テレNEWS NNN",
+   "title": "【サッカー】史上初4強！ヴァンフォーレ甲府 群馬代表に快勝 全日本U-12選手権 準決勝で大宮に挑む 山梨",
+   "url": "https://news.ntv.co.jp/n/ybs/category/sports/ys491df358ee574e9ca6f8806fd6183a94",
+   "published": "2026-12-28T10:42:03+09:00",
+   "image": "https://image.gallery.play.jp/ybs-news/articles/52e396f3371b410c89ec7a07424f9409/a1770cc9-3d17-4e8f-8819-dfae674fef8b.png?w=1200"
+  },
+  {
+   "source": "山梨日日新聞",
+   "title": "全日本Ｕ１２サッカー ＶＦ甲府が初の４強入り",
+   "url": "https://www.sannichi.co.jp/article/2026/12/28/80742342",
+   "published": "2026-12-28T10:41:47+09:00",
+   "image": null
+  },
+  {
+   "source": "フットボールチャンネル",
+   "title": "ヴァンフォーレ甲府 移籍情報2026/27 サッカーJリーグ 加入／退団／引退／昇格",
+   "url": "https://www.footballchannel.jp/2026/12/28/post815409/",
+   "published": "2026-12-28T10:38:06+09:00",
+   "image": "https://www.footballchannel.jp/wordpress/assets/2025/12/20251126_kofu.jpg"
+  },
+  {
+   "source": "JFA",
+   "title": "ヴァンフォーレ甲府 vs ＲＢ大宮アルディージャ 試合情報｜JFA 第50回全日本U-12サッカー選手権大会｜JFA.jp",
+   "url": "https://www.jfa.jp/match/japan_u12_football_championship_2026/final/match_page/m85.html",
+   "published": "2026-12-28T10:34:57+09:00",
+   "image": "https://www.jfa.jp/match/japan_u12_football_championship_2026/img/japan_u12_football_championship_2026_1200-630.png"
+  }
+ ],
+ "videos": [],
+ "failures": []
+}
