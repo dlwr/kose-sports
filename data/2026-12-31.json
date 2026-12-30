@@ -1,0 +1,332 @@
+{
+ "date": "2026-12-31",
+ "collected_at": "2026-12-31T06:01:13.821098+09:00",
+ "club": {
+  "record": "3勝4分15敗",
+  "rank": 20,
+  "league": "明治安田Ｊ２リーグ",
+  "next": null
+ },
+ "digest": {
+  "closed": false,
+  "links_only": false,
+  "top": null,
+  "second": null,
+  "briefs": [],
+  "rumors": [
+   {
+    "headline": "バウル帰還？ コーチ就任説が浮上",
+    "body": "5ch甲府スレに、バウルが帰還するとの書き込みがある。超掲示板にも、和田が師匠のバウルとともにコーチに就任するとの書き込みがあり、噂は本当なのかと尋ねる声が出ている。コーチ人事を巡る予想が続く中で、具体的な名前が挙がった。いずれも根拠は示されていない。クラブからの発表はなく、コーチ人事の動きは明らかになっていない。",
+    "origin": "5ch 甲府スレ・超掲示板",
+    "confidence": 2,
+    "links": [
+     {
+      "title": "5ch 甲府スレ 93",
+      "url": "https://kizuna.5ch.io/test/read.cgi/soccer/1798310171/93",
+      "source": "5ch 甲府スレ"
+     },
+     {
+      "title": "超掲示板 932000",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=932000",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931999",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931999",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   },
+   {
+    "headline": "志村ぼん、甲府の練習に参加もオファーなし 専大サッカー部ブログとの書き込み",
+    "body": "5ch甲府スレに、専修大の志村ぼんが甲府の練習に参加したがオファーは届かなかった、という書き込みがある。ソースは本人が専修大サッカー部のブログに書いた文章だという。超掲示板にも同様の書き込みが複数あり、惜しむ声や、すでに複数の選手が埋まるポジションでは厳しかったのではとの見方、他クラブでの活躍を願う声が出ている。クラブからの発表はなく、練習参加の経緯は明らかになっていない。",
+    "origin": "5ch 甲府スレ・超掲示板",
+    "confidence": 2,
+    "links": [
+     {
+      "title": "5ch 甲府スレ 90",
+      "url": "https://kizuna.5ch.io/test/read.cgi/soccer/1798310171/90",
+      "source": "5ch 甲府スレ"
+     },
+     {
+      "title": "超掲示板 931938",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931938",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931927",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931927",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931939",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931939",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931969",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931969",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   },
+   {
+    "headline": "4バック移行説、福井が戻る前提の予想も",
+    "body": "超掲示板に、福井が戻り守備が4バックに移行するとの前提で話す書き込みがある。その場合センターバックは頭数がそろうとして、熊倉兄の加入で補強は打ち止めになるのではとの見方がある。一方で、福井と小出のどちらかが欠ければ野澤、福元、遠藤が起用されることになり守備が不安だとして、最低1人の補強を求める声もある。いずれも根拠は示されていない。クラブからの発表はなく、布陣や起用の方針は明らかになっていない。",
+    "origin": "超掲示板",
+    "confidence": 2,
+    "links": [
+     {
+      "title": "超掲示板 932008",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=932008",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931830",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931830",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   },
+   {
+    "headline": "新オーナー迎え入れ論が続く インドネシアの名も",
+    "body": "超掲示板に、クラブが新たな出資者を迎える可能性を巡る書き込みが続いている。第三者割当増資で新オーナーが過半数を握る形が考えられるとの見方や、サンニチの持ち株は25%だとして買い手がつくのかとの疑問が出ている。「インドネシアでもどこの国の企業でも構わない」との声や、インドネシアの話が徐々に進めばよいとの書き込み、インドネシア代表DFの貸与を望む声もある。いずれも根拠は示されていない。クラブからの発表はなく、経営体制の動きは明らかになっていない。",
+    "origin": "超掲示板",
+    "confidence": 2,
+    "links": [
+     {
+      "title": "超掲示板 931875",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931875",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931854",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931854",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931866",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931866",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931933",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931933",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931858",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931858",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   },
+   {
+    "headline": "徳島のバルセロス、冬に退団なら獲得を？ 資金力を不安視する声も",
+    "body": "超掲示板に、徳島のルーカス・バルセロスが冬に退団するなら甲府もオファーを出してほしいとの書き込みがある。「バルセロスくるか？」との書き込みもある。一方で、J1下位のクラブも狙っているはずで甲府の資金力では厳しいとの見方や、既存の外国人選手とタイプが被るとの指摘もある。いずれも根拠は示されていない。クラブからの発表はなく、獲得の動きは明らかになっていない。",
+    "origin": "超掲示板",
+    "confidence": 2,
+    "links": [
+     {
+      "title": "超掲示板 931911",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931911",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931916",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931916",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931924",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931924",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931918",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931918",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   },
+   {
+    "headline": "内藤大和の移籍は「年明け」？ J1オファー記載のnoteを指摘する声",
+    "body": "超掲示板に、内藤大和の移籍は年明けとの書き込みがある。あるnoteにはJ1からのオファーとの記載があるとの指摘もある。一方で、移籍の話を先延ばしに書いているだけとの冷ややかな見方や、いつかは移籍するとの見方もあり、受け止めは割れている。いずれも根拠は示されていない。クラブからの発表はなく、移籍先や時期は明らかになっていない。",
+    "origin": "超掲示板",
+    "confidence": 2,
+    "links": [
+     {
+      "title": "超掲示板 931856",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931856",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931885",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931885",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931877",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931877",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931883",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931883",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931884",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931884",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   },
+   {
+    "headline": "藤井サリュー、ブレーク明けからすぐ出場できる？ 見方割れる",
+    "body": "超掲示板に、藤井サリューがウインターブレーク明けから公式戦に出られるのかを巡る書き込みが続いている。特別指定ではないので明けからすぐ出られるとの書き込みがある一方、特別指定はまだ受けていないはずだが背番号が決まっているので出場できるのではとの見方もある。卒業式など学校行事でその都度チームを離れるが、基本はチームにいるのではとの予想も出ている。いずれも根拠は示されていない。クラブからの発表はなく、出場時期は明らかになっていない。",
+    "origin": "超掲示板",
+    "confidence": 2,
+    "links": [
+     {
+      "title": "超掲示板 931841",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931841",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931852",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931852",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931864",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931864",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931882",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931882",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931862",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931862",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   },
+   {
+    "headline": "村上は残留か インスタ投稿から推測する声",
+    "body": "超掲示板に、村上はインスタグラムの投稿を見る限り残留らしいとの書き込みが1件ある。投稿の内容は示されていない。クラブからの発表はなく、去就は明らかになっていない。",
+    "origin": "超掲示板",
+    "confidence": 1,
+    "links": [
+     {
+      "title": "超掲示板 931923",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931923",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   }
+  ],
+  "boards": [
+   {
+    "headline": "5ch甲府スレ：志村ぼんのブログに惜しむ声 バウル帰還説も",
+    "body": "前の号は山梨学院の初戦と藤井サリューへの期待が中心だったが、今回は志村ぼんを巡る書き込みが目立つ。専修大サッカー部の本人のブログに、甲府の練習に参加したがオファーはなかったと書かれているとの紹介に、惜しむ声が出た。一方で、若い頃に良かったからといって成長するとは限らず、プロのスカウトの判断に素人が口を挟むべきではないとの冷静な意見もある。ほかにバウルが帰還するとの書き込みや、山梨日日新聞のコラムが知事の専用スタジアム公約を取り上げたとの紹介、知事選での投票を呼びかける投稿、山梨学院ラグビー部の快勝を伝える投稿が並んだ。書き込みは少なめで、惜しむ気持ちと静観が交じる空気だ。",
+    "board": "5ch 甲府スレ",
+    "links": [
+     {
+      "title": "5ch 甲府スレ 90",
+      "url": "https://kizuna.5ch.io/test/read.cgi/soccer/1798310171/90",
+      "source": "5ch 甲府スレ"
+     },
+     {
+      "title": "5ch 甲府スレ 94",
+      "url": "https://kizuna.5ch.io/test/read.cgi/soccer/1798310171/94",
+      "source": "5ch 甲府スレ"
+     },
+     {
+      "title": "5ch 甲府スレ 91",
+      "url": "https://kizuna.5ch.io/test/read.cgi/soccer/1798310171/91",
+      "source": "5ch 甲府スレ"
+     },
+     {
+      "title": "5ch 甲府スレ 93",
+      "url": "https://kizuna.5ch.io/test/read.cgi/soccer/1798310171/93",
+      "source": "5ch 甲府スレ"
+     },
+     {
+      "title": "5ch 甲府スレ 87",
+      "url": "https://kizuna.5ch.io/test/read.cgi/soccer/1798310171/87",
+      "source": "5ch 甲府スレ"
+     }
+    ],
+    "image": null
+   },
+   {
+    "headline": "超掲示板：「サリュー掲示板」から知事選・専スタ一色へ",
+    "body": "前の号は山梨学院の初戦を受けた藤井サリューの話題一色だったが、今回は知事が小瀬の専用スタジアム改修を、2027年1月24日投開票の知事選の公約に盛り込む考えを示したことで話題が一変した。「やっと思いが伝わった」と歓迎する声がある一方、選挙前の公約は信じられない、陸上トラックの移設や費用はどうなるのかと疑う声が目立つ。公約を守らせるためサポーターが監視を続けるべきだとの意見や、投票を呼びかける書き込みは選挙違反ではとの注意も出た。補強ではバルセロスやバウルの名前が挙がり、志村ぼんのブログを惜しむ声、新オーナー論も続く。期待と不信が割れ、議論が白熱する空気だ。",
+    "board": "超掲示板",
+    "links": [
+     {
+      "title": "超掲示板 931887",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931887",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931909",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931909",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931967",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931967",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931911",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931911",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 931938",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=931938",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   }
+  ],
+  "reads": [],
+  "editorial": "大晦日になってもクラブからの発表は聞こえず、紙面は掲示板の噂とにらめっこになった。専用スタジアムの話は1月24日の投開票まで続きそうで、編集部もぼやくのは年が明けてからにしたい。除夜の鐘より先に補強の発表が鳴ってほしいが、願うだけでは鳴らないのが悲しいところだ。"
+ },
+ "news": [
+  {
+   "source": "FC.ISE-SHIMA",
+   "title": "秋本 倫孝氏 監督就任のお知らせ",
+   "url": "https://fc-iseshima.co.jp/news/article/2026/1669/",
+   "published": "2026-12-30T16:57:47+09:00",
+   "image": "https://fc-iseshima.org/img/news/2026/1669-thumb.jpg"
+  },
+  {
+   "source": "ゲキサカ",
+   "title": "甲府入り発表「圧倒的なプレーを」山梨学院DF藤井サリューが3得点関与、みんなの“サリュッペ”最後の冬へ",
+   "url": "https://web.gekisaka.jp/news/highschool/detail/?466164-466164-fl",
+   "published": "2026-12-30T10:12:00+09:00",
+   "image": "https://f.image.geki.jp/data/image/news/2560/467000/466164/news_466164_1.jpg?time=20261230101323"
+  }
+ ],
+ "videos": [],
+ "failures": [
+  "山梨日日新聞",
+  "k1968k.blog106.fc2.com"
+ ]
+}
