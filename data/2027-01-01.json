@@ -1,0 +1,221 @@
+{
+ "date": "2027-01-01",
+ "collected_at": "2027-01-01T06:01:03.981737+09:00",
+ "club": {
+  "record": "3勝4分15敗",
+  "rank": 20,
+  "league": "明治安田Ｊ２リーグ",
+  "next": {
+   "date": "2027-02-20",
+   "round": "第23節",
+   "time": "14:00",
+   "opponent": "ジュビロ磐田",
+   "home": false,
+   "venue": "ヤマハスタジアム"
+  }
+ },
+ "digest": {
+  "closed": false,
+  "links_only": false,
+  "top": {
+   "headline": "熊倉ツインズ、進路も「たまたま」一緒",
+   "body": "ブログ「raioh」が、甲府への加入が決まった熊倉弘貴を「双子の弟と再び同じチームに」と題して紹介している。弘貴の完全移籍加入は28日にクラブから発表された。弟はすでに甲府に在籍するMF熊倉弘達である。\n記事によると、兄弟は大学進学を互いに相談せずに決めたが、たまたま両方とも日本大学だったという。そんな双子が、プロの舞台でも再び同じチームでプレーすることになった、と書き手は伝えている。\n甲府は明治安田J2リーグで3勝4分15敗の20位。次の試合は2月20日、第23節のジュビロ磐田戦（アウェイ）である。",
+   "links": [
+    {
+     "title": "熊倉弘貴、甲府へ。双子の弟と再び同じチームに",
+     "url": "https://note.com/lofty_takin5175/n/n59a984fe0f0b",
+     "source": "raioh"
+    }
+   ],
+   "image": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/02337e9d450c2613cf6c3247b49246272e2e91d4.png"
+  },
+  "second": null,
+  "briefs": [],
+  "rumors": [
+   {
+    "headline": "補強に資金を使うのか 赤字覚悟論と社長への評価",
+    "body": "超掲示板に、補強にお金を使うことの是非を巡る書き込みが複数ある。今季多少の赤字になっても、降格するより翌年度の収入が大きく、財務上はよいとの見方がある。一方で、強気に資金を使ってJ3に落ちれば予算的に厳しいとの指摘や、補強で赤字になって降格すれば大赤字になるとの声もある。長田社長が今になって財布を緩めたことを一定評価しつつ、シーズン前に支出を絞った責任を問う書き込みもある。いずれも根拠は示されていない。クラブからの発表はなく、補強予算の方針は明らかになっていない。",
+    "origin": "超掲示板",
+    "confidence": 2,
+    "links": [
+     {
+      "title": "超掲示板 932027",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=932027",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 932020",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=932020",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 932036",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=932036",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 932017",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=932017",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 932025",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=932025",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   },
+   {
+    "headline": "DFのOBがコーチに？ 「山フト」で見たとの書き込み",
+    "body": "超掲示板に、DFのOBがコーチとして来るかもしれないと「山フト」に出ていたとの書き込みが1件ある。バウルかどうかは分からないと添えられている。コーチ人事を巡っては、バウルの帰還説が出ていた。いずれも根拠は示されていない。クラブからの発表はなく、コーチ人事の動きは明らかになっていない。",
+    "origin": "超掲示板",
+    "confidence": 1,
+    "links": [
+     {
+      "title": "超掲示板 932030",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=932030",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   },
+   {
+    "headline": "元日にサプライズ発表？ 予告めいた書き込み",
+    "body": "超掲示板に、何かサプライズ発表があるはずとの書き込みが1件ある。内容は示されていない。クラブからの発表はなく、発表の有無や中身は明らかになっていない。",
+    "origin": "超掲示板",
+    "confidence": 1,
+    "links": [
+     {
+      "title": "超掲示板 932032",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=932032",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   },
+   {
+    "headline": "契約満了の発表が来る？ 短い書き込み",
+    "body": "超掲示板に、契約満了の発表がありますよとの書き込みが1件ある。対象の選手などは示されていない。クラブからの発表はなく、選手の去就は明らかになっていない。",
+    "origin": "超掲示板",
+    "confidence": 1,
+    "links": [
+     {
+      "title": "超掲示板 932297",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=932297",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   }
+  ],
+  "boards": [
+   {
+    "headline": "5ch甲府スレ：新年の運勢占いから一転、学院惜敗に「見慣れた内容」",
+    "body": "前の号は志村ぼんのブログを惜しむ声が中心だったが、今回は新年のあいさつと運勢を占う書き込みで始まり、山梨学院が長崎に敗れた試合の話題が中心になった。シュート26本を放ちながら決め切れなかったことや、ミドルシュートの多さ、9番を早く下げた交代への疑問が並ぶ。攻めているのに点が取れない展開を「見慣れた内容」と甲府に重ねる書き込みもある。藤井サリューについては、速さを評価する声の一方、この日は攻撃参加が少なかったとの指摘もあった。来年の今頃はJ2昇格を期待できる状況になっていてほしいとの願いや、残留争いが最終節までもつれてほしいとの書き込みもある。悔しさと新年の願いが交じる空気だ。",
+    "board": "5ch 甲府スレ",
+    "links": [
+     {
+      "title": "5ch 甲府スレ 125",
+      "url": "https://kizuna.5ch.io/test/read.cgi/soccer/1798310171/125",
+      "source": "5ch 甲府スレ"
+     },
+     {
+      "title": "5ch 甲府スレ 116",
+      "url": "https://kizuna.5ch.io/test/read.cgi/soccer/1798310171/116",
+      "source": "5ch 甲府スレ"
+     },
+     {
+      "title": "5ch 甲府スレ 106",
+      "url": "https://kizuna.5ch.io/test/read.cgi/soccer/1798310171/106",
+      "source": "5ch 甲府スレ"
+     },
+     {
+      "title": "5ch 甲府スレ 134",
+      "url": "https://kizuna.5ch.io/test/read.cgi/soccer/1798310171/134",
+      "source": "5ch 甲府スレ"
+     },
+     {
+      "title": "5ch 甲府スレ 128",
+      "url": "https://kizuna.5ch.io/test/read.cgi/soccer/1798310171/128",
+      "source": "5ch 甲府スレ"
+     }
+    ],
+    "image": null
+   },
+   {
+    "headline": "超掲示板：新年の「絶対残留」祈願と選手権の悔しさ、知事選不信も続く",
+    "body": "前の号は知事選と専用スタジアム一色だったが、今回は新年のあいさつと残留祈願が多く並んだ。そこへ山梨学院が長崎に敗れた試合の感想が重なり、決定力不足や9番の交代を悔やむ声が続いた。藤井サリューは速さへの称賛が相次いで「原付」と呼ぶ声も出た一方、ポジショニングを指摘してすぐの出場は難しいとの見方もある。「甲府で頑張って」と激励する書き込みも多い。補強では資金の使い方を巡る議論が続き、内藤大和には「来年もよろしく」との本人の言葉を喜ぶ声や、移籍しても応援するとの声が出た。年明け最初の磐田戦に勝って勢いに乗りたいとの期待もある。スタジアムは、選挙前の公約は信じられないとの不信が引き続き目立つ。願いと不安が混じり、残留への覚悟がにじむ空気だ。",
+    "board": "超掲示板",
+    "links": [
+     {
+      "title": "超掲示板 932290",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=932290",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 932129",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=932129",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 932191",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=932191",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 932036",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=932036",
+      "source": "超掲示板"
+     },
+     {
+      "title": "超掲示板 932313",
+      "url": "https://bm.best-hit.tv/ventforet/comment.php?log_id=932313",
+      "source": "超掲示板"
+     }
+    ],
+    "image": null
+   }
+  ],
+  "reads": [
+   {
+    "headline": "知事選の「スタジアム公約」を、民主主義の弊害という切り口で",
+    "body": "ヘルマンさんが、山梨県知事選挙2027で掲げられるスタジアム建設の公約を取り上げ、「民主主義の弊害」という視点から論じている。",
+    "links": [
+     {
+      "title": "山梨県知事選挙2027〜スタジアム建設公約にみる民主主義の弊害〜",
+      "url": "https://note.com/estebangerman/n/nc1eeba90e9da",
+      "source": "ヘルマン"
+     }
+    ],
+    "image": "https://assets.st-note.com/production/uploads/images/357133170/rectangle_large_type_2_9e982160e78643e60bfa3237bdd6a4fd.png?width=800"
+   }
+  ],
+  "editorial": "元日の紙面は、一面が双子の読み物、あとは掲示板に並ぶ「絶対残留」の祈願と選手権の悔しさ、それに知事選の話で埋まった。これだけ残留の願掛けが集まれば、おみくじを引くまでもなく今年の運勢が気になる。まずは2月の磐田戦まで、編集部も気持ちを切らさずに待ちたい。"
+ },
+ "news": [
+  {
+   "source": "Yahoo!ニュース",
+   "title": "【高校サッカー】大量6得点！山梨学院が初戦突破 エース近藤は2ゴール J2甲府加入内定の藤井は3点に絡む（YBS山梨放送）",
+   "url": "https://news.yahoo.co.jp/articles/51863e34ad14debf8fe28660a81e60f04263f437",
+   "published": "2026-12-31T11:29:00+09:00",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261229-03947177-ybs-000-6-view.jpg?exp=10800"
+  },
+  {
+   "source": "47NEWS",
+   "title": "ＦＣ伊勢志摩、新監督に秋本氏 サッカー東海リーグ",
+   "url": "https://www.47news.jp/15455530.html",
+   "published": "2026-12-31T11:00:00+09:00",
+   "image": "https://img.cf.47news.jp/static/renewal/common/img/thumb_large.png"
+  },
+  {
+   "source": "Yahoo!ニュース",
+   "title": "FC伊勢志摩、新監督に秋本氏 サッカー東海リーグ（伊勢新聞）",
+   "url": "https://news.yahoo.co.jp/articles/845a2c909bc77ed9bad6558786693f3509559b2d",
+   "published": "2026-12-31T08:01:52+09:00",
+   "image": null
+  }
+ ],
+ "videos": [],
+ "failures": []
+}
